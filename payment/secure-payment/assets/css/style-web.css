@@ -1,0 +1,146 @@
+body{
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    color: #000;
+    background: #f6f9ff;
+}
+a:hover, a:focus, button:hover, button:focus{
+    outline: none;
+}
+
+.errors {
+    background: #ffc8c8;
+    padding: 6px;
+    margin-bottom: 10px;
+    font-size: 12px;
+    color: #000;
+    border-radius: 3px;
+    margin-top: 10px;
+}
+section {
+    padding: 60px 0;
+    clear: both;
+}
+h1,h2,h3,h4,h5,h6{
+    font-family: 'Poppins', sans-serif;
+}
+p {
+    font-family: 'Poppins', sans-serif;
+    color: #2c2f39;
+}
+.step-two {
+    background: white;
+    width: 90%;
+    margin: 20px auto 0;
+    padding: 22px 0;
+}
+
+.step-two .pay-wrapper {
+    box-shadow: 0 0 5px #ccc;
+    padding: 0 30px 40px;
+    border-radius: 8px;
+    width: 50%;
+    margin: auto;
+}
+
+.step-two .pay-wrapper h4 {
+    color: white;
+    margin: 0;
+    display: inline-block;
+    font-size: 21px;
+    font-weight: 600;
+}
+
+.step-two .pay-wrapper h5 {
+    color: white;
+    margin: auto;
+    display: inline-block;
+    float: right;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.step-two .pay-wrapper .head {
+    background: #0f88da;
+    padding: 16px 20px;
+    border-radius: 8px 8px 0 0;
+    margin-left: -30px;
+    width: calc(100% + 60px);
+}
+
+.step-two h2 {
+    text-align: center;
+    margin: 0 0 20px;
+    font-size: 24px;
+}
+.step-two .pay-wrapper h6 {
+    text-align: center;
+    margin: 20px 0 0;
+    font-size: 18px;
+    color: #565656;
+    border-bottom: 1px solid #e3e3e3;
+    padding-bottom: 20px;
+}
+
+.step-two .pay-wrapper h6 img {
+    margin-left: 20px;
+}
+.step-two .form-wrapper {margin-top: 24px;}
+
+.step-two .form-control {
+    background: #fafafa;
+    height: 46px !important;
+    border: 1px solid #e9e9e9;
+    font-size: 14px;
+}
+
+
+.step-two .form-wrapper .row {
+    margin: 0 -16px;
+    margin-bottom: 15px;
+}
+
+.step-two .form-wrapper .row [class*='col-'] {
+    padding: 0 8px;
+}
+.step-two button {
+    background: #0f88da;
+    border: none;
+    color: white;
+    font-size: 17px;
+    font-weight: 500;
+    padding: 8px 100px;
+    margin: 20px auto 0;
+    display: table;
+    border-radius: 6px;
+    font-family: 'Poppins', sans-serif;
+    box-shadow: 0 4px #0c69a9;
+    letter-spacing: 1px;
+    cursor:pointer;
+}
+.step-two h5 {
+    text-align: center;
+    margin: 25px 0 20px;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.step-two .master {
+    /* border: 2px solid#e7e7e7; */
+    text-align: center;
+    padding: 23px 0;
+    border-radius: 6px;
+    width: 55%;
+    margin: auto;
+}
+.step-two .form-control:focus {
+    outline: none !important;
+    box-shadow: none;
+    border-color: #0f88da;
+}
+img{
+    max-width: 100%;
+}
+.step-two .master img {
+    max-width: 75%;
+}

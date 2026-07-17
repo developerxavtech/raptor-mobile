@@ -1,0 +1,58 @@
+[03-Feb-2023 16:16:07 UTC] PHP Fatal error:  Uncaught (Status 402) (Request req_Fxzts8VvnL5NKU) Your card has insufficient funds.
+  thrown in /home/customer/www/logozeal.com/public_html/payment/secure-payment/stripe-php-master/lib/Exception/ApiErrorException.php on line 38
+[03-Feb-2023 16:41:08 UTC] PHP Fatal error:  Uncaught (Status 402) (Request req_kXAhrBnZda4DmM) Your card has insufficient funds.
+  thrown in /home/customer/www/logozeal.com/public_html/payment/secure-payment/stripe-php-master/lib/Exception/ApiErrorException.php on line 38
+[03-Feb-2023 18:14:06 UTC] PHP Fatal error:  Uncaught (Status 402) (Request req_hynZTI9xCZWmU5) Your card was declined.
+  thrown in /home/customer/www/logozeal.com/public_html/payment/secure-payment/stripe-php-master/lib/Exception/ApiErrorException.php on line 38
+[03-Feb-2023 18:36:18 UTC] PHP Fatal error:  Uncaught (Status 402) (Request req_Axn5300vX8NrKD) Your card was declined.
+  thrown in /home/customer/www/logozeal.com/public_html/payment/secure-payment/stripe-php-master/lib/Exception/ApiErrorException.php on line 38
+[03-Feb-2023 18:39:30 UTC] PHP Fatal error:  Uncaught (Status 402) (Request req_xTbKA3rBOFHh2T) Your card was declined.
+  thrown in /home/customer/www/logozeal.com/public_html/payment/secure-payment/stripe-php-master/lib/Exception/ApiErrorException.php on line 38
+[03-Feb-2023 19:37:10 UTC] PHP Fatal error:  Uncaught (Status 402) (Request req_1jAjNQ4WneLAzr) Your card was declined.
+  thrown in /home/customer/www/logozeal.com/public_html/payment/secure-payment/stripe-php-master/lib/Exception/ApiErrorException.php on line 38
+[03-Feb-2023 19:44:39 UTC] PHP Fatal error:  Uncaught (Status 402) (Request req_UY8jeG7GCUOsfz) Your card was declined.
+  thrown in /home/customer/www/logozeal.com/public_html/payment/secure-payment/stripe-php-master/lib/Exception/ApiErrorException.php on line 38
+[03-Feb-2023 19:47:38 UTC] PHP Fatal error:  Uncaught (Status 402) (Request req_loaFSffj4gBEE2) Your card was declined.
+  thrown in /home/customer/www/logozeal.com/public_html/payment/secure-payment/stripe-php-master/lib/Exception/ApiErrorException.php on line 38
+[03-Feb-2023 20:39:08 UTC] PHP Fatal error:  Uncaught (Status 402) (Request req_BJubEgd82XfEo4) Your card was declined.
+  thrown in /home/customer/www/logozeal.com/public_html/payment/secure-payment/stripe-php-master/lib/Exception/ApiErrorException.php on line 38
+[08-Feb-2023 00:22:21 UTC] PHP Fatal error:  Uncaught (Status 402) (Request req_iOO6eSUH6MDXwi) Invalid account.
+  thrown in /home/customer/www/logozeal.com/public_html/payment/secure-payment/stripe-php-master/lib/Exception/ApiErrorException.php on line 38
+[08-Feb-2023 00:41:31 UTC] PHP Fatal error:  Uncaught (Status 402) (Request req_UTp3bpxowd4yub) Your card was declined.
+  thrown in /home/customer/www/logozeal.com/public_html/payment/secure-payment/stripe-php-master/lib/Exception/ApiErrorException.php on line 38
+[08-Feb-2023 19:47:29 UTC] PHP Fatal error:  Uncaught (Status 402) (Request req_QtafsS2qlRETOa) Your card was declined.
+  thrown in /home/customer/www/logozeal.com/public_html/payment/secure-payment/stripe-php-master/lib/Exception/ApiErrorException.php on line 38
+[08-Feb-2023 19:51:54 UTC] PHP Fatal error:  Uncaught (Status 402) (Request req_c6bRD4H3A9FgP8) Your card was declined.
+  thrown in /home/customer/www/logozeal.com/public_html/payment/secure-payment/stripe-php-master/lib/Exception/ApiErrorException.php on line 38
+[08-Feb-2023 19:55:30 UTC] PHP Fatal error:  Uncaught (Status 402) (Request req_ehW3Cd4n1OCaTS) Your card was declined.
+  thrown in /home/customer/www/logozeal.com/public_html/payment/secure-payment/stripe-php-master/lib/Exception/ApiErrorException.php on line 38
+[09-Feb-2023 00:30:05 UTC] PHP Fatal error:  Uncaught (Status 402) (Request req_9L5I06nQh3pDt6) Your card was declined.
+  thrown in /home/customer/www/logozeal.com/public_html/payment/secure-payment/stripe-php-master/lib/Exception/ApiErrorException.php on line 38
+[09-Feb-2023 16:08:58 UTC] PHP Fatal error:  Uncaught (Status 402) (Request req_yKdoHD49VYofID) Your card was declined.
+  thrown in /home/customer/www/logozeal.com/public_html/payment/secure-payment/stripe-php-master/lib/Exception/ApiErrorException.php on line 38
+[09-Feb-2023 19:53:05 UTC] PHP Fatal error:  Uncaught (Status 402) (Request req_m7JFgLWC9Rjrkn) Your card was declined.
+  thrown in /home/customer/www/logozeal.com/public_html/payment/secure-payment/stripe-php-master/lib/Exception/ApiErrorException.php on line 38
+[10-Feb-2023 21:40:09 UTC] PHP Fatal error:  Uncaught (Status 402) (Request req_eQwTOL5Kt50KfJ) Your card was declined.
+  thrown in /home/customer/www/logozeal.com/public_html/payment/secure-payment/stripe-php-master/lib/Exception/ApiErrorException.php on line 38
+[10-Feb-2023 22:25:50 UTC] PHP Fatal error:  Uncaught (Status 402) (Request req_JmEu0LVNkIkaJY) Your card was declined.
+  thrown in /home/customer/www/logozeal.com/public_html/payment/secure-payment/stripe-php-master/lib/Exception/ApiErrorException.php on line 38
+[11-Feb-2023 00:49:03 UTC] PHP Fatal error:  Uncaught (Status 402) (Request req_X9VmfpByG0keqD) Your card has insufficient funds.
+  thrown in /home/customer/www/logozeal.com/public_html/payment/secure-payment/stripe-php-master/lib/Exception/ApiErrorException.php on line 38
+[14-Feb-2023 23:33:41 UTC] PHP Fatal error:  Uncaught (Status 402) (Request req_PfzN8DWsD6YaP4) Your card was declined.
+  thrown in /home/customer/www/logozeal.com/public_html/payment/secure-payment/stripe-php-master/lib/Exception/ApiErrorException.php on line 38
+[15-Feb-2023 17:57:22 UTC] PHP Fatal error:  Uncaught (Status 402) (Request req_Mk99FbBpqqdZR3) Your card was declined.
+  thrown in /home/customer/www/logozeal.com/public_html/payment/secure-payment/stripe-php-master/lib/Exception/ApiErrorException.php on line 38
+[15-Feb-2023 17:58:58 UTC] PHP Fatal error:  Uncaught (Status 402) (Request req_SlskBrN9BGUOPY) Your card was declined.
+  thrown in /home/customer/www/logozeal.com/public_html/payment/secure-payment/stripe-php-master/lib/Exception/ApiErrorException.php on line 38
+[15-Feb-2023 18:58:58 UTC] PHP Fatal error:  Uncaught (Status 402) (Request req_aYZw0zHLHUUJRX) Your card was declined.
+  thrown in /home/customer/www/logozeal.com/public_html/payment/secure-payment/stripe-php-master/lib/Exception/ApiErrorException.php on line 38
+[15-Feb-2023 19:19:47 UTC] PHP Fatal error:  Uncaught (Status 400) (Request req_7CKVt21uSxjJGb) This value must be greater than or equal to 1.
+  thrown in /home/customer/www/logozeal.com/public_html/payment/secure-payment/stripe-php-master/lib/Exception/ApiErrorException.php on line 38
+[15-Feb-2023 19:23:53 UTC] PHP Fatal error:  Uncaught (Status 402) (Request req_fzQzMKXeSTNlfR) Your card was declined.
+  thrown in /home/customer/www/logozeal.com/public_html/payment/secure-payment/stripe-php-master/lib/Exception/ApiErrorException.php on line 38
+[15-Feb-2023 21:15:19 UTC] PHP Fatal error:  Uncaught (Status 402) (Request req_kkN8ip9n8xaIad) Your card was declined.
+  thrown in /home/customer/www/logozeal.com/public_html/payment/secure-payment/stripe-php-master/lib/Exception/ApiErrorException.php on line 38
+[15-Feb-2023 21:17:09 UTC] PHP Fatal error:  Uncaught (Status 402) (Request req_S5hnucjPRDqls8) Your card was declined.
+  thrown in /home/customer/www/logozeal.com/public_html/payment/secure-payment/stripe-php-master/lib/Exception/ApiErrorException.php on line 38
+[15-Feb-2023 21:18:02 UTC] PHP Fatal error:  Uncaught (Status 402) (Request req_CL0oG7FHlSdLvc) Your card was declined.
+  thrown in /home/customer/www/logozeal.com/public_html/payment/secure-payment/stripe-php-master/lib/Exception/ApiErrorException.php on line 38

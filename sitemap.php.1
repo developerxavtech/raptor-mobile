@@ -1,0 +1,53 @@
+<?php
+include 'include/config.php';
+include 'include/meta.php';
+
+header("Content-Type: application/xml; charset=utf-8");
+
+echo '<?xml version="1.0" encoding="UTF-8"?>' . PHP_EOL;
+echo '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">' . PHP_EOL;
+
+$base_url = "https://raptormobileapps.com";
+
+// Add URLs from meta.php
+foreach ($meta as $path => $data) {
+    if ($path === "/") {
+        $url = $base_url . "/";
+        $priority = "1.00";
+    } else {
+        $url = $base_url . $path;
+        $priority = "0.80";
+    }
+    
+    // Set higher priority for portfolio and services if needed
+    if (strpos($path, '/services/') === 0 || strpos($path, '/solutions/') === 0 || strpos($path, '/industries/') === 0) {
+        $priority = "0.80";
+    } elseif (strpos($path, '/portfolio/') === 0) {
+        $priority = "0.64";
+    } elseif ($path === "/blog-detail") {
+        $priority = "0.64";
+    }
+
+    echo '  <url>' . PHP_EOL;
+    echo '    <loc>' . htmlspecialchars($url) . '</loc>' . PHP_EOL;
+    echo '    <lastmod>' . date('Y-m-d\TH:i:sP') . '</lastmod>' . PHP_EOL;
+    echo '    <priority>' . $priority . '</priority>' . PHP_EOL;
+    echo '  </url>' . PHP_EOL;
+}
+
+// Future: Fetch blogs from database if available
+/*
+if (isset($conn)) {
+    $result = $conn->query("SELECT slug, updated_at FROM blogs WHERE status = 'published'");
+    while ($row = $result->fetch_assoc()) {
+        echo '  <url>' . PHP_EOL;
+        echo '    <loc>' . htmlspecialchars($base_url . '/blog/' . $row['slug']) . '</loc>' . PHP_EOL;
+        echo '    <lastmod>' . date('Y-m-d\TH:i:sP', strtotime($row['updated_at'])) . '</lastmod>' . PHP_EOL;
+        echo '    <priority>0.64</priority>' . PHP_EOL;
+        echo '  </url>' . PHP_EOL;
+    }
+}
+*/
+
+echo '</urlset>';
+?>

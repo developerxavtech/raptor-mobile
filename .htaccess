@@ -1,0 +1,20 @@
+RewriteEngine On
+
+# ✅ Exclude sitemap from redirect
+RewriteCond %{REQUEST_URI} !sitemap\.php$
+RewriteCond %{THE_REQUEST} /([^.]+)\.php [NC]
+RewriteRule ^ /%1 [NC,L,R=301]
+
+# ✅ sitemap.xml → sitemap.php
+RewriteRule ^sitemap\.xml$ sitemap.php [L]
+
+# ✅ Internally map clean URLs → .php
+RewriteCond %{REQUEST_FILENAME}.php -f
+RewriteRule ^ %{REQUEST_URI}.php [NC,L]
+
+# ✅ Remove index.php
+RewriteRule ^(.*)index\.(php|html?)$ /$1 [R=301,NC,L]
+
+Options -Indexes
+
+ErrorDocument 404 /404.php

@@ -1,0 +1,148 @@
+/* Extra large devices (large desktops, 1200px and up) */
+@media (min-width: 1600px) {
+  .container {
+    max-width: 1440px;
+  }
+}
+
+@media (max-width: 1500px) {
+  .process-list li + li {
+    margin-left: 0rem;
+  }
+  .process-content {
+    width: 170px;
+  }
+  .process-list li {
+    gap: 0;
+  }
+}
+
+@media (max-width: 1440px) {
+  html {
+    font-size: 54.5%;
+  }
+}
+@media (max-width: 1366px) {
+  html {
+    font-size: 52.5%;
+  }
+  .section--main form {
+    padding: 4.4rem;
+  }
+  .process-list li figure:after {
+    bottom: -35px;
+  }
+  .process-list-down.process-list li figure:before {
+    top: -19px;
+  }
+}
+@media (max-width: 1200px) {
+  html {
+    font-size: 45%;
+  }
+}
+
+@media (max-width: 1024px) {
+  .process-list li figure img {
+    width: 120px;
+  }
+}
+
+@media (max-width: 991px) {
+  html {
+    font-size: 43%;
+  }
+  .header {
+    padding: 2rem 0;
+  }
+  .navbar {
+    justify-content: center;
+    gap: 2rem;
+  }
+  .navbar-brand {
+    width: 110px;
+  }
+  .navbar-nav {
+    flex-direction: inherit;
+  }
+  .header {
+    position: unset;
+    height: auto;
+  }
+  .section--main {
+    height: auto;
+    padding: 9.6rem 0;
+  }
+  .section--main form {
+    margin-top: 4rem;
+  }
+  .section {
+    text-align: center;
+  }
+  .process-list li figure:after {
+    display: none;
+  }
+  .blue-line {
+    display: none;
+  }
+  .process-content {
+    order: 1;
+  }
+  .process-list li figure {
+    flex: 0 0 100%;
+  }
+  .process-number {
+    position: unset;
+    transform: unset;
+  }
+  .process-list li figure img {
+    display: none;
+  }
+  .process-content {
+    margin: 0;
+  }
+
+  .process-content p {
+    min-height: 100px;
+  }
+  .process-list li {
+    flex-direction: column;
+    flex: 0 0 33%;
+  }
+}
+
+@media (max-width: 768px) {
+  .row-ind .col-md-12 {
+    display: none;
+  }
+  .main-slider .slide figure {
+    margin: 0 auto;
+    width: 20rem;
+    height: 20rem;
+  }
+  .exp-tile {
+    margin-bottom: 2rem;
+  }
+  .logos {
+    justify-content: center;
+  }
+  .nav-pills {
+    gap: 1rem;
+  }
+  .footer {
+    text-align: center;
+  }
+  .footer-bottom {
+    flex-wrap: wrap;
+    flex-direction: column-reverse;
+  }
+  .nav-item{
+      display:none;
+  }
+  .nav-item.show-on-phone{
+      display:inline-block;
+  }
+}
+
+@media (max-width: 576px) {
+}

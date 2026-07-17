@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="350" height="150" viewBox="0 0 350 150">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_7553" data-name="Rectangle 7553" width="350" height="150"/>
+    </clipPath>
+    <linearGradient id="linear-gradient" x1="0.5" x2="0.5" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#ffd705"/>
+      <stop offset="0.333" stop-color="#f49b0e"/>
+      <stop offset="0.633" stop-color="#ec6c16"/>
+      <stop offset="0.862" stop-color="#e74f1b"/>
+      <stop offset="0.994" stop-color="#e6451d"/>
+    </linearGradient>
+  </defs>
+  <g id="pul_logo" data-name="pul logo" clip-path="url(#clip-path)">
+    <g id="Group_69102" data-name="Group 69102" transform="translate(21755 5732)">
+      <path id="Path_18616" data-name="Path 18616" d="M-714.627,5534.1a33.374,33.374,0,0,0-33.255,33.134,33.2,33.2,0,0,0,33.255,33.375h18.753v-7.351h-18.753a25.739,25.739,0,0,1-25.9-26.025,25.915,25.915,0,0,1,25.9-25.783,25.848,25.848,0,0,1,25.664,25.3v33.858h7.35v-33.858A33.308,33.308,0,0,0-714.627,5534.1Z" transform="translate(-20906.342 -11213.592)" fill="url(#linear-gradient)"/>
+      <path id="Union_1" data-name="Union 1" d="M24.952,89.016C8.162,89.016,0,81.791,0,66.925V54H6.958V66.925c0,5.692,1.725,9.757,5.126,12.083,2.653,1.86,6.628,2.8,11.8,2.8H46.3c4.533,0,7.454-.553,9.189-1.74,2.577-1.657,3.9-4.819,3.9-9.383V54h6.877V76.987c0,7.646-4.235,12.03-11.619,12.03ZM35.319,52.79a5.463,5.463,0,1,1,5.463,5.462A5.463,5.463,0,0,1,35.319,52.79Zm-14.729,0a5.463,5.463,0,1,1,5.463,5.462A5.462,5.462,0,0,1,20.591,52.79Zm38.024-5.463a26.029,26.029,0,0,0-32.829-20.94V7.35H7.351V47.327H0V0H33.135V18.073A33.387,33.387,0,0,1,66.029,47.327Z" transform="translate(-21582.652 -5702)" stroke="rgba(0,0,0,0)" stroke-miterlimit="10" stroke-width="1" fill="url(#linear-gradient)"/>
+      <path id="Path_18619" data-name="Path 18619" d="M-746.842,5503.516h-60.523v7.282h26.621v81.735h7.282V5510.8h26.621Z" transform="translate(-20890.635 -11205.516)" fill="url(#linear-gradient)"/>
+      <path id="Path_18620" data-name="Path 18620" d="M-505.321,5600.512h-51.188v-5.641l29.556-40.061c2.091-2.7,4.106-5.161,6.24-7.771l.074-.088c.728-.891,1.467-1.795,2.222-2.725l.269-.331V5542h-35.64V5534.3h47.9l-.107,6.2-29.155,39.5c-2.43,3.417-5.018,6.722-8.387,10.708l-.282.335v1.913h38.5Z" transform="translate(-20956.875 -11213.646)" fill="url(#linear-gradient)"/>
+    </g>
+  </g>
+</svg>
