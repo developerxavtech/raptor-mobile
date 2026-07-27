@@ -18,28 +18,58 @@ $title = $meta[$currentPath]['title'] ?? WEBSITE_NAME;
 $description = $meta[$currentPath]['description'] ?? "Leading mobile app development company.";
 
 ?>
+<?php
+// Auto-detect protocol
+$protocol = (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off') ? "https://" : "http://";
+
+// Auto-detect the folder your site is running from
+$scriptDir = rtrim(dirname($_SERVER['SCRIPT_NAME']), '/\\');
+
+// Strip known subfolders (blog, admin, etc.) so BASE_URL always points to site root
+$basePath = preg_replace('#/(blog|admin)(/.*)?$#', '', $scriptDir);
+
+define('BASE_URL', $protocol . $_SERVER['HTTP_HOST'] . $basePath . '/');
+?>
 
 <title><?php echo htmlspecialchars($title); ?></title>
 <meta name="description" content="<?php echo htmlspecialchars($description); ?>">
 
    
-        <meta name="author" content="<?php echo WEBSITE_NAME; ?>">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <meta name="generator" content="<?php echo WEBSITE_NAME; ?>">
-        <link rel="shortcut icon" type="image/x-icon" href="/assets/images/favv.png">
-        <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700;900&display=swap">
-        <link href="/assets/fonts/gotham.css" rel="stylesheet">
-        <link rel="stylesheet" href="/assets/css/bootstrap.css">
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fancybox/3.5.7/jquery.fancybox.min.css" integrity="sha512-H9jrZiiopUdsLpg94A333EfumgUBpO9MdbxStdeITo+KEIMaNfHNvwyjjDJb+ERPaRS6DpyRlKbvPUasNItRyw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-        <link rel="stylesheet" href="/assets/css/owl.theme.default.min.css">
-        <link rel="stylesheet" href="/assets/css/owl.carousel.min.css">
-        <link rel="stylesheet" href="/assets/css/side-menu.css">
-        <link rel="stylesheet" href="/assets/css/animate.min.css">
-        <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-        <link rel="stylesheet" href="/assets/css/hover.css">
-        <link rel="stylesheet" href="/assets/css/style.css">
-        <link rel="stylesheet" href="/assets/css/responsive.css">
-        <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.min.css">
+    <meta name="author" content="<?php echo WEBSITE_NAME; ?>">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="generator" content="<?php echo WEBSITE_NAME; ?>">
+<link rel="shortcut icon" type="image/x-icon" href="<?php echo BASE_URL; ?>assets/images/favv.png">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700;900&display=swap">
+
+
+<link href="<?php echo BASE_URL; ?>assets/fonts/gotham.css" rel="stylesheet">
+<link rel="stylesheet" href="<?php echo BASE_URL; ?>assets/css/bootstrap.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fancybox/3.5.7/jquery.fancybox.min.css" integrity="sha512-H9jrZiiopUdsLpg94A333EfumgUBpO9MdbxStdeITo+KEIMaNfHNvwyjjDJb+ERPaRS6DpyRlKbvPUasNItRyw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<link rel="stylesheet" href="<?php echo BASE_URL; ?>assets/css/owl.theme.default.min.css">
+<link rel="stylesheet" href="<?php echo BASE_URL; ?>assets/css/owl.carousel.min.css">
+<link rel="stylesheet" href="<?php echo BASE_URL; ?>assets/css/side-menu.css">
+<link rel="stylesheet" href="<?php echo BASE_URL; ?>assets/css/animate.min.css">
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+<link rel="stylesheet" href="<?php echo BASE_URL; ?>assets/css/hover.css">
+<link rel="stylesheet" href="<?php echo BASE_URL; ?>assets/css/style.css">
+<link rel="stylesheet" href="<?php echo BASE_URL; ?>assets/css/responsive.css">
+<link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.min.css"><meta name="author" content="<?php echo WEBSITE_NAME; ?>">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="generator" content="<?php echo WEBSITE_NAME; ?>">
+<link rel="shortcut icon" type="image/x-icon" href="<?php echo BASE_URL; ?>assets/images/favv.png">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700;900&display=swap">
+<link href="<?php echo BASE_URL; ?>assets/fonts/gotham.css" rel="stylesheet">
+<link rel="stylesheet" href="<?php echo BASE_URL; ?>assets/css/bootstrap.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fancybox/3.5.7/jquery.fancybox.min.css" integrity="sha512-H9jrZiiopUdsLpg94A333EfumgUBpO9MdbxStdeITo+KEIMaNfHNvwyjjDJb+ERPaRS6DpyRlKbvPUasNItRyw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<link rel="stylesheet" href="<?php echo BASE_URL; ?>assets/css/owl.theme.default.min.css">
+<link rel="stylesheet" href="<?php echo BASE_URL; ?>assets/css/owl.carousel.min.css">
+<link rel="stylesheet" href="<?php echo BASE_URL; ?>assets/css/side-menu.css">
+<link rel="stylesheet" href="<?php echo BASE_URL; ?>assets/css/animate.min.css">
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+<link rel="stylesheet" href="<?php echo BASE_URL; ?>assets/css/hover.css">
+<link rel="stylesheet" href="<?php echo BASE_URL; ?>assets/css/style.css">
+<link rel="stylesheet" href="<?php echo BASE_URL; ?>assets/css/responsive.css">
+<link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.min.css">
         <meta name="google-site-verification" content="tOCP3nEhLtOWMeVUo_nwPAxRq8YlUnmy_iLFnYJrIEo" />
         <!-- Google tag (gtag.js) -->
         <script async src="https://www.googletagmanager.com/gtag/js?id=G-98G80JPMYB"></script>
