@@ -62,3 +62,433 @@ setInputFilter(document.getElementsByName("customer_phone"), function(value) {
     console.log(canonical)
     canonical.setAttribute("href", fullUrl);
 })();
+
+
+$(document).ready(function () {
+    $('.cs-slider').owlCarousel({
+        loop: true,
+        margin: 30,
+        nav: false,
+        dots: true,
+        autoplay: true,
+        autoplayTimeout: 5000,
+        autoplayHoverPause: true,
+        responsive: {
+            0:    { items: 1, margin: 16 },
+            576:  { items: 1, margin: 16 },
+            768:  { items: 2, margin: 20 },
+            992:  { items: 3, margin: 24 }
+        }
+    });
+});
+
+$(document).ready(function () {
+    var $testimonialSlider = $('.testimonial-slider').owlCarousel({
+        loop: true,
+        margin: 24,
+        nav: false,
+        dots: false,
+        autoplay: true,
+        autoplayTimeout: 5000,
+        autoplayHoverPause: true,
+        responsive: {
+            0:    { items: 1, margin: 16 },
+            576:  { items: 1, margin: 16 },
+            768:  { items: 2, margin: 20 },
+            992:  { items: 3, margin: 20 },
+            1200: { items: 3, margin: 24 }
+        }
+    });
+
+    $('.ts-prev').on('click', function () {
+        $testimonialSlider.trigger('prev.owl.carousel');
+    });
+
+    $('.ts-next').on('click', function () {
+        $testimonialSlider.trigger('next.owl.carousel');
+    });
+});
+
+
+document.addEventListener('DOMContentLoaded', function () {
+    var cards = document.querySelectorAll('#industryCards .ind-card');
+
+    cards.forEach(function (card) {
+        card.addEventListener('mouseenter', function () {
+            cards.forEach(function (c) { c.classList.remove('active'); });
+            card.classList.add('active');
+        });
+    });
+
+    // Optional: for touch devices, tap expands the card first,
+    // tap again (or the link) navigates through.
+    cards.forEach(function (card) {
+        card.addEventListener('touchstart', function (e) {
+            if (!card.classList.contains('active')) {
+                e.preventDefault();
+                cards.forEach(function (c) { c.classList.remove('active'); });
+                card.classList.add('active');
+            }
+        }, { passive: false });
+    });
+});
+
+// =============================================================
+// COMPLIANCE ACCORDION — single-open toggle
+// =============================================================
+document.querySelectorAll('.compliance-accordion').forEach(function (accordion) {
+    var items = accordion.querySelectorAll('.compliance-item');
+
+    items.forEach(function (item) {
+        var toggle = item.querySelector('.compliance-item__toggle');
+
+        toggle.addEventListener('click', function () {
+            var isActive = item.classList.contains('active');
+
+            items.forEach(function (el) {
+                el.classList.remove('active');
+                el.querySelector('.compliance-item__toggle').setAttribute('aria-expanded', 'false');
+            });
+
+            if (!isActive) {
+                item.classList.add('active');
+                toggle.setAttribute('aria-expanded', 'true');
+            }
+        });
+    });
+});
+
+// =============================================================
+// INSIGHTS TABS — Podcast & Webinar / Insights & News
+// =============================================================
+document.querySelectorAll('.insights-tabs').forEach(function (tabs) {
+    var buttons = tabs.querySelectorAll('.insights-tab');
+    var section = tabs.closest('.insights-section');
+
+    buttons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+            var target = btn.getAttribute('data-tab');
+
+            buttons.forEach(function (b) {
+                var active = b === btn;
+                b.classList.toggle('is-active', active);
+                b.setAttribute('aria-selected', active ? 'true' : 'false');
+            });
+
+            section.querySelectorAll('.insights-panel').forEach(function (panel) {
+                var isTarget = panel.getAttribute('data-panel') === target;
+                panel.classList.toggle('is-active', isTarget);
+                panel.hidden = !isTarget;
+            });
+        });
+    });
+});
+
+document.addEventListener("DOMContentLoaded", function () {
+    const topBrandsSwiper = new Swiper(".top_brands_slider", {
+        slidesPerView: 5,
+        spaceBetween: 30,
+        loop: true,
+        speed: 5000,
+        autoplay: {
+            delay: 0,
+            disableOnInteraction: false,
+            pauseOnMouseEnter: true,
+        },
+        allowTouchMove: true,
+        breakpoints: {
+            320: {
+                slidesPerView: 2,
+                spaceBetween: 15,
+            },
+            576: {
+                slidesPerView: 3,
+                spaceBetween: 20,
+            },
+            768: {
+                slidesPerView: 4,
+                spaceBetween: 25,
+            },
+            992: {
+                slidesPerView: 5,
+                spaceBetween: 30,
+            },
+        },
+    });
+});
+document.addEventListener('DOMContentLoaded', function () {
+    if (typeof Swiper === 'undefined') {
+        console.error('Swiper is not loaded. Include Swiper CSS and JS before initializing this slider.');
+        return;
+    }
+
+    new Swiper('.ai_multi_domain_slider', {
+        slidesPerView: 1,
+        spaceBetween: 15,
+        speed: 600,
+        loop: false,
+        watchOverflow: true,
+        pagination: {
+            el: '.ai-service-pagination',
+            clickable: true
+        },
+        navigation: {
+            nextEl: '.ai-service-next',
+            prevEl: '.ai-service-prev'
+        },
+        breakpoints: {
+            0:    { slidesPerView: 1, spaceBetween: 15 },
+            576:  { slidesPerView: 1, spaceBetween: 20 },
+            768:  { slidesPerView: 2, spaceBetween: 20 },
+            1200: { slidesPerView: 3, spaceBetween: 24 }
+        }
+    });
+});
+document.addEventListener('DOMContentLoaded', function () {
+
+if (typeof Swiper === 'undefined') {
+    console.error('Swiper JS is not loaded.');
+    return;
+}
+
+const caseSlider = document.querySelector('.new_case_temp_slider');
+
+if (caseSlider) {
+    new Swiper('.new_case_temp_slider', {
+        slidesPerView: 1,
+        spaceBetween: 20,
+        speed: 600,
+        loop: true,
+        autoplay: {
+            delay: 4000,
+            disableOnInteraction: false
+        },
+        breakpoints: {
+            768: {
+                slidesPerView: 1.15
+            },
+            992: {
+                // ~75% active slide + ~25% peek of the next one
+                slidesPerView: 1.33
+            }
+        }
+    });
+}
+
+});
+document.addEventListener('DOMContentLoaded', function () {
+
+if (typeof Swiper === 'undefined') {
+    console.error('Swiper JS is not loaded.');
+    return;
+}
+
+new Swiper('.why_choose_ai_new', {
+    slidesPerView: 3,
+    spaceBetween: 24,
+    speed: 600,
+    loop: false,
+    watchOverflow: true,
+
+    breakpoints: {
+        0: {
+            slidesPerView: 1,
+            spaceBetween: 15
+        },
+        576: {
+            slidesPerView: 2,
+            spaceBetween: 20
+        },
+        992: {
+            slidesPerView: 3,
+            spaceBetween: 24
+        }
+    }
+});
+
+
+});
+document.addEventListener('DOMContentLoaded', function () {
+
+if (typeof Swiper === 'undefined') {
+    console.error('Swiper JS is not loaded.');
+    return;
+}
+
+new Swiper('.mySwiper', {
+    slidesPerView: 2,
+    spaceBetween: 15,
+    speed: 600,
+    loop: true,
+    autoplay: {
+        delay: 2500,
+        disableOnInteraction: false
+    },
+    breakpoints: {
+        576: {
+            slidesPerView: 3,
+            spaceBetween: 20
+        },
+        992: {
+            slidesPerView: 4,
+            spaceBetween: 24
+        },
+        1200: {
+            slidesPerView: 5,
+            spaceBetween: 24
+        }
+    }
+});
+
+});
+// =============================================================
+// FAQ ACCORDION — slide toggle, one open at a time
+// =============================================================
+function toggleFAQ(index) {
+    var body = document.getElementById('faq-answer-' + index);
+    if (!body) return;
+    var box = body.closest('.accordion-box');
+    var isOpen = box.classList.contains('open');
+
+    document.querySelectorAll('.services_faqs .accordion-box.open').forEach(function (b) {
+        b.classList.remove('open');
+        b.querySelector('.accordion-body').style.maxHeight = null;
+    });
+
+    if (!isOpen) {
+        box.classList.add('open');
+        body.style.maxHeight = body.scrollHeight + 'px';
+    }
+}
+
+// =============================================================
+// AI PROCESS — click a step to expand it horizontally
+// =============================================================
+document.addEventListener('DOMContentLoaded', function () {
+    var wrap = document.getElementById('aiProcessSteps');
+    if (!wrap) return;
+    var steps = wrap.querySelectorAll('.ai-step');
+
+    function activate(index) {
+        steps.forEach(function (step, i) {
+            var on = i === index;
+            step.classList.toggle('active', on);
+            step.querySelector('.ai-step-tab').setAttribute('aria-expanded', on);
+        });
+    }
+
+    steps.forEach(function (step, i) {
+        step.querySelector('.ai-step-tab').addEventListener('click', function () {
+            activate(i);
+        });
+        step.querySelector('.ai-step-arrow').addEventListener('click', function () {
+            activate((i + 1) % steps.length);
+        });
+    });
+});
+
+
+
+
+document.addEventListener("DOMContentLoaded", function () {
+    const sliderElement = document.querySelector(".androidTechSwiper");
+
+    if (!sliderElement) return;
+
+    if (typeof Swiper === "undefined") {
+        console.error("Swiper library is not loaded.");
+        return;
+    }
+
+    // Prevent duplicate initialization
+    if (sliderElement.swiper) return;
+
+    new Swiper(sliderElement, {
+        slidesPerView: 4,
+        slidesPerGroup: 1,
+        spaceBetween: 20,
+        speed: 600,
+
+        grabCursor: true,
+        simulateTouch: true,
+        allowTouchMove: true,
+        touchStartPreventDefault: false,
+        touchMoveStopPropagation: false,
+
+        watchOverflow: true,
+
+        pagination: {
+            el: ".tech-pagination",
+            clickable: true
+        },
+
+        breakpoints: {
+            320: {
+                slidesPerView: 1,
+                spaceBetween: 15
+            },
+            576: {
+                slidesPerView: 2,
+                spaceBetween: 15
+            },
+            768: {
+                slidesPerView: 3,
+                spaceBetween: 20
+            },
+            1024: {
+                slidesPerView: 4,
+                spaceBetween: 20
+            }
+        }
+    });
+});
+
+
+
+
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const section = document.querySelector(".android-benefits-section");
+    if (!section) return;
+    const tabs = Array.from(section.querySelectorAll(".benefit-tab"));
+    const panels = Array.from(section.querySelectorAll(".benefit-panel"));
+
+    if (!tabs.length || !panels.length) return;
+
+    function activate(index, focus) {
+        tabs.forEach(function (tab, i) {
+            const selected = i === index;
+            tab.classList.toggle("active", selected);
+            tab.setAttribute("aria-selected", String(selected));
+            tab.tabIndex = selected ? 0 : -1;
+            panels[i].classList.toggle("active", selected);
+            panels[i].hidden = !selected;
+        });
+        if (focus) tabs[index].focus();
+    }
+
+    tabs.forEach(function (tab, index) {
+        tab.type = "button";
+        tab.id = "android-benefit-tab-" + index;
+        tab.setAttribute("role", "tab");
+        tab.setAttribute("aria-controls", "android-benefit-panel-" + index);
+        panels[index].id = "android-benefit-panel-" + index;
+        panels[index].setAttribute("role", "tabpanel");
+        panels[index].setAttribute("aria-labelledby", tab.id);
+        panels[index].tabIndex = 0;
+        tab.addEventListener("click", function () { activate(index, false); });
+        tab.addEventListener("keydown", function (event) {
+            let next = index;
+            if (event.key === "ArrowDown" || event.key === "ArrowRight") next = (index + 1) % tabs.length;
+            else if (event.key === "ArrowUp" || event.key === "ArrowLeft") next = (index - 1 + tabs.length) % tabs.length;
+            else if (event.key === "Home") next = 0;
+            else if (event.key === "End") next = tabs.length - 1;
+            else return;
+            event.preventDefault();
+            activate(next, true);
+        });
+    });
+    activate(0, false);
+
+});

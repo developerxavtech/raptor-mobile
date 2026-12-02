@@ -2,8 +2,8 @@
 
 $meta = [
     "/" => [
-        "title" => "Best Mobile App Development Company | Hire App Developers",
-        "description" => "Hire top app developers from the best mobile app development company. We build Android & iOS apps that work seamlessly across all platforms."
+        "title" => "Mobile App Development Company USA | Raptor Mobile Apps",
+        "description" => "Raptor Mobile Apps is a mobile app development company in the USA, building custom iOS, Android and cross-platform apps. Get a free project consultation."
     ],
     
     "/services/application-development" => [

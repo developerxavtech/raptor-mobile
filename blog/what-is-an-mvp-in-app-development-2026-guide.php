@@ -1,3 +1,4 @@
+<?php $body_class = 'blog-detail-page'; ?>
 <?php include '../include/header.php'; ?>
 
 <div id="about-header" class="inner-header about-testimonils-banner d-flex align-items-center">
@@ -485,23 +486,6 @@
     </div>
 </section>
 
-<style>
-header .inner-header:before {
-    top: 0;
-}
-.blog-meta .badge-primary {
-    background: linear-gradient(90deg, #2897fc 0, #365bed 100%);
-    border: none;
-}
-.main-content p {
-    font-size: 18px;
-    line-height: 1.8;
-    color: #444;
-}
-.badge-primary {
-    color: #fff;
-}
-</style>
 
 <?php include '../include/footer.php'; ?>
 

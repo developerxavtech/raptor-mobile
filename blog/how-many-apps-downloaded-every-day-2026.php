@@ -1,3 +1,4 @@
+<?php $body_class = 'blog-detail-page'; ?>
 <?php include '../include/header.php'; ?>
 <div id="about-header" class="inner-header about-testimonils-banner d-flex align-items-center">
     <div class="container">
@@ -492,44 +493,6 @@ This is why more companies choose a <a href="https://raptormobileapps.com/servic
     </div>
 </section>
 
-<style>
-header .inner-header:before{
-    top:0;
-}
-    .blog-hero {
-        background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.8)), url('https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&q=80&w=1920') no-repeat center center;
-        background-size: cover;
-        height: 70vh;
-        min-height: 500px;
-    }
-
-    .blog-meta .badge-primary {
-        background: linear-gradient(90deg, #2897fc 0, #365bed 100%);
-        border: none;
-    }
-
-    .border-left-blue {
-        border-left: 5px solid #365bed;
-    }
-
-    .text-blue {
-        color: #365bed;
-    }
-
-    .blog-quote {
-        border-radius: 10px;
-    }
-
-    .main-content p {
-        font-size: 18px;
-        line-height: 1.8;
-        color: #444;
-    }
-
-    .badge-primary {
-        color: #fff;
-    }
-</style>
 
 <?php include '../include/footer.php'; ?>
 <script type="application/ld+json">

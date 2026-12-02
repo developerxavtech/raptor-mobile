@@ -10,3 +10,35 @@ Stack trace:
 Stack trace:
 #0 {main}
   thrown in /home/raptormobileapps/public_html/include/footer.php on line 8
+[27-Nov-2026 01:29:00 UTC] Mail error: SMTP Error: Could not authenticate.SMTP server error: QUIT command failed
+[27-Nov-2026 01:29:00 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "CRM_API_TOKEN" in /home/raptormobileapps/public_html/include/send_data.php:208
+Stack trace:
+#0 /home/raptormobileapps/public_html/include/send_data.php(250): push_to_crm('Quod voluptas p...', NULL, 'gefu@mailinator...', 'Adipisci except...', 'https://raptorm...', 'raptormobileapp...', NULL, 'No Message', '{"Service":"Gam...')
+#1 /home/raptormobileapps/public_html/include/send_data.php(320): send_mail_to_admin('Quod voluptas p...', NULL, 'gefu@mailinator...', 'Adipisci except...', 'https://raptorm...', 'raptormobileapp...', 'Contact Form (r...', NULL, 'No Message', 'info@raptormobi...', Array)
+#2 {main}
+  thrown in /home/raptormobileapps/public_html/include/send_data.php on line 208
+[27-Nov-2026 01:35:54 UTC] Mail error: SMTP Error: Could not authenticate.SMTP server error: QUIT command failed
+[27-Nov-2026 01:35:54 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "CRM_API_TOKEN" in /home/raptormobileapps/public_html/include/send_data.php:208
+Stack trace:
+#0 /home/raptormobileapps/public_html/include/send_data.php(250): push_to_crm('sds', NULL, 'sds@fsf.com', '12', 'https://raptorm...', 'raptormobileapp...', NULL, 'No Message', '{"Service":"App...')
+#1 /home/raptormobileapps/public_html/include/send_data.php(320): send_mail_to_admin('sds', NULL, 'sds@fsf.com', '12', 'https://raptorm...', 'raptormobileapp...', 'Contact Form (r...', NULL, 'No Message', 'info@raptormobi...', Array)
+#2 {main}
+  thrown in /home/raptormobileapps/public_html/include/send_data.php on line 208
+[27-Nov-2026 01:37:19 UTC] Mail error: SMTP Error: Could not authenticate.SMTP server error: QUIT command failed
+[27-Nov-2026 01:37:19 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "CRM_API_TOKEN" in /home/raptormobileapps/public_html/include/send_data.php:208
+Stack trace:
+#0 /home/raptormobileapps/public_html/include/send_data.php(250): push_to_crm('sasa', NULL, 'sasa@dsd.com', '123', 'https://raptorm...', 'raptormobileapp...', NULL, 'No Message', '{"Service":"","...')
+#1 /home/raptormobileapps/public_html/include/send_data.php(320): send_mail_to_admin('sasa', NULL, 'sasa@dsd.com', '123', 'https://raptorm...', 'raptormobileapp...', 'Contact Form (r...', NULL, 'No Message', 'info@raptormobi...', Array)
+#2 {main}
+  thrown in /home/raptormobileapps/public_html/include/send_data.php on line 208
+[27-Nov-2026 01:37:39 UTC] Mail error: SMTP Error: Could not authenticate.SMTP server error: QUIT command failed
+[27-Nov-2026 01:37:39 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "CRM_API_TOKEN" in /home/raptormobileapps/public_html/include/send_data.php:208
+Stack trace:
+#0 /home/raptormobileapps/public_html/include/send_data.php(250): push_to_crm('sasa', NULL, 'sasa@dsd.com', '123', 'https://raptorm...', 'raptormobileapp...', NULL, 'No Message', '{"Service":"","...')
+#1 /home/raptormobileapps/public_html/include/send_data.php(320): send_mail_to_admin('sasa', NULL, 'sasa@dsd.com', '123', 'https://raptorm...', 'raptormobileapp...', 'Contact Form (r...', NULL, 'No Message', 'info@raptormobi...', Array)
+#2 {main}
+  thrown in /home/raptormobileapps/public_html/include/send_data.php on line 208
+[27-Nov-2026 01:40:12 UTC] Mail error: SMTP Error: Could not authenticate.SMTP server error: QUIT command failed
+[27-Nov-2026 01:41:42 UTC] Mail error: SMTP Error: Could not authenticate.SMTP server error: QUIT command failed
+[27-Nov-2026 01:42:03 UTC] Mail error: SMTP Error: Could not authenticate.SMTP server error: QUIT command failed
+[27-Nov-2026 01:45:20 UTC] Mail error: SMTP Error: Could not authenticate.SMTP server error: QUIT command failed

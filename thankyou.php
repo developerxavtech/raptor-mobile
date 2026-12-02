@@ -1,17 +1,8 @@
 <?php $page_title_check = "Thank You"; ?>
 <?php $page_check = "thankyou"; ?>
+<?php $body_class = 'thankyou-page'; ?>
 <?php include("include/header.php"); ?>
 <script>(function(w,d,t,r,u){var f,n,i;w[u]=w[u]||[],f=function(){var o={ti:"97089819", enableAutoSpaTracking: true};o.q=w[u],w[u]=new UET(o),w[u].push("pageLoad")},n=d.createElement(t),n.src=r,n.async=1,n.onload=n.onreadystatechange=function(){var s=this.readyState;s&&s!=="loaded"&&s!=="complete"||(f(),n.onload=n.onreadystatechange=null)},i=d.getElementsByTagName(t)[0],i.parentNode.insertBefore(n,i)})(window,document,"script","//bat.bing.com/bat.js","uetq");</script>
-<style>
-    img.thank_gif {
-    filter: invert(1);
-    }
-    a.theme_btn {
-    padding: 12px 20px;
-    background-color: #0056b3;
-    color: #fff;
-    }
-</style>
 <section class="thankyouwrp" style="background-color: #000;">
     <div class="container text-center">
         <div class="row">

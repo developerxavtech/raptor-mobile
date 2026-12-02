@@ -1,5 +1,6 @@
 
 
+<?php $body_class = 'blog-list-page'; ?>
 <?php include '../include/header.php'; ?>
 
 <div id="about-header" class="inner-header about-testimonils-banner d-flex align-items-center">
@@ -222,60 +223,5 @@
     </div>
 </section>
 
-<style>
-.blog-card {
-    transition: all 0.3s ease-in-out;
-    border-radius: 15px;
-    overflow: hidden;
-}
-.blog-card:hover {
-    transform: translateY(-10px);
-    box-shadow: 0 20px 40px rgba(0,0,0,0.1) !important;
-}
-.blog-img-wrapper {
-    position: relative;
-    overflow: hidden;
-    height: 250px;
-}
-.blog-img-wrapper img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    transition: all 0.5s ease;
-}
-.blog-card:hover .blog-img-wrapper img {
-    transform: scale(1.1);
-}
-.blog-category {
-    position: absolute;
-    top: 15px;
-    left: 15px;
-    background: linear-gradient(90deg,#2897fc 0,#365bed 100%);
-    color: #fff;
-    padding: 5px 15px;
-    border-radius: 20px;
-    font-size: 12px;
-    font-weight: 600;
-    text-transform: uppercase;
-}
-.pagination .page-item .page-link {
-    color: #365bed;
-    border: none;
-    margin: 0 5px;
-    border-radius: 5px;
-    font-weight: 600;
-}
-.pagination .page-item.active .page-link {
-    background: linear-gradient(90deg,#2897fc 0,#365bed 100%);
-    color: #fff;
-}
-.inner-header {
-    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&q=80&w=1920') no-repeat center center;
-    background-size: cover;
-    padding: 150px 0 100px;
-}
-header .inner-header:before{
-top:0;}
-</style>
 
 <?php include '../include/footer.php'; ?>

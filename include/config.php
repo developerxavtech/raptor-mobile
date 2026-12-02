@@ -27,8 +27,8 @@
 // }
 $site_url = "https://raptormobileapps.com/";
 define('ADMIN_EMAIL', 'info@raptormobileapps.com');
-define('ADMIN_EMAIL_SENDER', 'sender.mail2024@gmail.com');
-define('ADMIN_APP_PASSWORD', 'nilg gpcc hltl evkd');
+define('ADMIN_EMAIL_SENDER', 'developerxavtech@gmail.com');
+define('ADMIN_APP_PASSWORD', 'qsvzhrwhoenccaux');
 define('PHONE', '872 201 1166');
 define('PHONE_HREF', 'tel:+18722011166');
 define('EMAIL', 'info@raptormobileapps.com');
@@ -37,6 +37,7 @@ define('CONTACT_EMAIL', 'info@raptormobileapps.com');
 define('CONTACT_EMAIL_HREF', 'mailto:info@raptormobileapps.com');
 define('ADDRESS', '');
 define('ADDRESS_HREF', '');
+define('CRM_API_TOKEN', '387072e9fa9e7910479120068d9000b202aa1b54');
 define('ADDRESS_2', '');
 define('WEBSITE_NAME', 'Raptor Mobile Apps');
 define('WEBSITE_LINK', 'https://raptormobileapps.com/');

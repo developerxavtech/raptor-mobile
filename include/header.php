@@ -18,60 +18,42 @@ $title = $meta[$currentPath]['title'] ?? WEBSITE_NAME;
 $description = $meta[$currentPath]['description'] ?? "Leading mobile app development company.";
 
 ?>
-<?php
-// Auto-detect protocol
-$protocol = (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off') ? "https://" : "http://";
-
-// Auto-detect the folder your site is running from
-$scriptDir = rtrim(dirname($_SERVER['SCRIPT_NAME']), '/\\');
-
-// Strip known subfolders (blog, admin, etc.) so BASE_URL always points to site root
-$basePath = preg_replace('#/(blog|admin)(/.*)?$#', '', $scriptDir);
-
-define('BASE_URL', $protocol . $_SERVER['HTTP_HOST'] . $basePath . '/');
-?>
 
 <title><?php echo htmlspecialchars($title); ?></title>
 <meta name="description" content="<?php echo htmlspecialchars($description); ?>">
 
    
-    <meta name="author" content="<?php echo WEBSITE_NAME; ?>">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="generator" content="<?php echo WEBSITE_NAME; ?>">
-<link rel="shortcut icon" type="image/x-icon" href="<?php echo BASE_URL; ?>assets/images/favv.png">
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700;900&display=swap">
-
-
-<link href="<?php echo BASE_URL; ?>assets/fonts/gotham.css" rel="stylesheet">
-<link rel="stylesheet" href="<?php echo BASE_URL; ?>assets/css/bootstrap.css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fancybox/3.5.7/jquery.fancybox.min.css" integrity="sha512-H9jrZiiopUdsLpg94A333EfumgUBpO9MdbxStdeITo+KEIMaNfHNvwyjjDJb+ERPaRS6DpyRlKbvPUasNItRyw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-<link rel="stylesheet" href="<?php echo BASE_URL; ?>assets/css/owl.theme.default.min.css">
-<link rel="stylesheet" href="<?php echo BASE_URL; ?>assets/css/owl.carousel.min.css">
-<link rel="stylesheet" href="<?php echo BASE_URL; ?>assets/css/side-menu.css">
-<link rel="stylesheet" href="<?php echo BASE_URL; ?>assets/css/animate.min.css">
-<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-<link rel="stylesheet" href="<?php echo BASE_URL; ?>assets/css/hover.css">
-<link rel="stylesheet" href="<?php echo BASE_URL; ?>assets/css/style.css">
-<link rel="stylesheet" href="<?php echo BASE_URL; ?>assets/css/responsive.css">
-<link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.min.css"><meta name="author" content="<?php echo WEBSITE_NAME; ?>">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="generator" content="<?php echo WEBSITE_NAME; ?>">
-<link rel="shortcut icon" type="image/x-icon" href="<?php echo BASE_URL; ?>assets/images/favv.png">
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700;900&display=swap">
-<link href="<?php echo BASE_URL; ?>assets/fonts/gotham.css" rel="stylesheet">
-<link rel="stylesheet" href="<?php echo BASE_URL; ?>assets/css/bootstrap.css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fancybox/3.5.7/jquery.fancybox.min.css" integrity="sha512-H9jrZiiopUdsLpg94A333EfumgUBpO9MdbxStdeITo+KEIMaNfHNvwyjjDJb+ERPaRS6DpyRlKbvPUasNItRyw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-<link rel="stylesheet" href="<?php echo BASE_URL; ?>assets/css/owl.theme.default.min.css">
-<link rel="stylesheet" href="<?php echo BASE_URL; ?>assets/css/owl.carousel.min.css">
-<link rel="stylesheet" href="<?php echo BASE_URL; ?>assets/css/side-menu.css">
-<link rel="stylesheet" href="<?php echo BASE_URL; ?>assets/css/animate.min.css">
-<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-<link rel="stylesheet" href="<?php echo BASE_URL; ?>assets/css/hover.css">
-<link rel="stylesheet" href="<?php echo BASE_URL; ?>assets/css/style.css">
-<link rel="stylesheet" href="<?php echo BASE_URL; ?>assets/css/responsive.css">
-<link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.min.css">
+        <meta name="author" content="<?php echo WEBSITE_NAME; ?>">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="generator" content="<?php echo WEBSITE_NAME; ?>">
+        <link rel="shortcut icon" type="image/x-icon" href="/assets/images/favv.png">
+        <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700;900&display=swap">
+        <link href="/assets/fonts/gotham.css" rel="stylesheet">
+                <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fancybox/3.5.7/jquery.fancybox.min.css" integrity="sha512-H9jrZiiopUdsLpg94A333EfumgUBpO9MdbxStdeITo+KEIMaNfHNvwyjjDJb+ERPaRS6DpyRlKbvPUasNItRyw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <link rel="stylesheet" href="/assets/css/owl.theme.default.min.css">
+        <link rel="stylesheet" href="/assets/css/owl.carousel.min.css">
+        <link rel="stylesheet" href="/assets/css/side-menu.css">
+        <link rel="stylesheet" href="/assets/css/animate.min.css">
+        <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+        <link rel="stylesheet" href="/assets/css/hover.css">
+        <link rel="stylesheet" href="/assets/css/style.css?ver=<?php echo filemtime(__DIR__ . '/../assets/css/style.css'); ?>">
+        <link rel="stylesheet" href="/assets/css/responsive.css?ver=<?php echo filemtime(__DIR__ . '/../assets/css/responsive.css'); ?>">
+        <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.min.css">
         <meta name="google-site-verification" content="tOCP3nEhLtOWMeVUo_nwPAxRq8YlUnmy_iLFnYJrIEo" />
         <!-- Google tag (gtag.js) -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+
+               
+<link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+/>
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
         <script async src="https://www.googletagmanager.com/gtag/js?id=G-98G80JPMYB"></script>
         <script>
             window.dataLayer = window.dataLayer || [];
@@ -107,14 +89,58 @@ fbq('track', 'PageView');
         <noscript><img height="1" width="1" style="display:none"
             src="https://www.facebook.com/tr?id=2778451422324360&ev=PageView&noscript=1"
             /></noscript>
+            <script>
+(function () {
+    function showPane(pane, on) {
+        pane.classList.toggle('active', on);
+        pane.classList.toggle('show', on);
+        pane.style.display = on ? 'block' : 'none';
+    }
+
+    function activateTab(trigger) {
+        var sel = trigger.getAttribute('data-bs-target') || trigger.getAttribute('href');
+        if (!sel || sel === '#') return;
+
+        var target = document.querySelector(sel);
+        var nav = trigger.closest('.nav');
+        if (!target || !nav) return;
+
+        var content = target.closest('.tab-content');
+        if (!content) return;
+
+        nav.querySelectorAll('[data-bs-toggle="pill"], [data-bs-toggle="tab"]').forEach(function (btn) {
+            btn.classList.remove('active');
+            btn.setAttribute('aria-selected', 'false');
+        });
+        trigger.classList.add('active');
+        trigger.setAttribute('aria-selected', 'true');
+
+        content.querySelectorAll(':scope > .tab-pane').forEach(function (pane) {
+            showPane(pane, false);
+        });
+        showPane(target, true);
+    }
+
+    document.addEventListener('click', function (e) {
+        var trigger = e.target.closest('[data-bs-toggle="pill"], [data-bs-toggle="tab"]');
+        if (!trigger) return;
+        e.preventDefault();
+        e.stopImmediatePropagation(); // Bootstrap ka handler dobara na chale
+        activateTab(trigger);
+    }, true);
+
+    console.log('[tabs] ready, triggers:',
+        document.querySelectorAll('[data-bs-toggle="pill"]').length);
+})();
+</script>
         <!-- End Meta Pixel Code -->
     </head>
-    <body>
+    <body<?php echo !empty($body_class) ? ' class="' . htmlspecialchars($body_class) . '"' : ''; ?>>
         <div id="overlay"></div>
         <header class>
         <div class="header-wrap">
             <nav class="navbar fixed-top navbar-expand-xl navbar-dark">
-                <div class="container-fluid">
+                <div class="container">
                     <a class="navbar-brand" href="/">
                     <img loading="lazy" alt="<?php echo WEBSITE_NAME; ?>" class="img-fluid" src="/assets/images/logo.png">
                     <img loading="lazy" alt="<?php echo WEBSITE_NAME; ?>" class=" d-none img-fluid" src="/assets/images/logo-b.png">
@@ -452,7 +478,7 @@ fbq('track', 'PageView');
                                                     <li>
                                                         <div class="dropdown-item">
                                                             <img loading="lazy" alt="<?php echo WEBSITE_NAME; ?>" class src="/assets/svg/employee.svg">
-                                                            <span>600+ <small>Employees</small></span>
+                                                            <span>150+ <small>Employees</small></span>
                                                         </div>
                                                     </li>
                                                     <li>
@@ -661,3 +687,4 @@ fbq('track', 'PageView');
                 </ul>
             </nav>
         </div>
+        </header>
