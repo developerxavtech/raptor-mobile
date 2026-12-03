@@ -3,8 +3,8 @@
     <div class="row align-items-center">
       <div class="col-lg-6 mb-4">
         <div class="txtwrp section-heading text-left">
-          <h2>Ready to Build Your Next <span class="text-accent">Success-Focused</span> Mobile App?</h2>
-          <p>Tell us about your idea and we will help you refine it and take it to the next level.</p>
+          <h2><?php echo isset($cf_title) ? $cf_title : 'Ready to Build Your Next <span class="text-accent">Success-Focused</span> Mobile App?'; ?></h2>
+          <?php echo isset($cf_text) ? $cf_text : '<p>Tell us about your idea and we will help you refine it and take it to the next level.</p>'; ?>
           <ul class="contact-info">
             <li class="phone"><i class="fa fa-phone"></i><a href="tel:8722011166">872 201 1166</a></li>
             <li class="email"><i class="fa fa-envelope"></i><a href="mailto:info@raptormobileapps.com">info@raptormobileapps.com</a></li>
@@ -26,7 +26,7 @@
             <div class="lablewrp"><textarea name="msg" rows="4" placeholder="Describe your project"></textarea></div>
 
             <div class="lablewrp">
-              <input class="btnm" type="submit" name="send_data" value="Submit">
+              <input class="btnm" type="submit" name="send_data" value="<?php echo isset($cf_btn) ? htmlspecialchars($cf_btn) : 'Submit'; ?>">
               <div class="loader"><img src="/loader.gif" alt="Loading"></div>
               <div class="success"></div>
               <div class="error"></div>
