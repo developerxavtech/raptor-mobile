@@ -174,7 +174,7 @@
         </div>
         <!-- CTA -->
         <div class="text-center ss-footer-cta">
-            <a href="/services" class="btn btn-gr">Scope Your Android Build</a>
+            <a href="/services" class="btn btn-gr" data-rp-open>Scope Your Android Build</a>
         </div>
     </div>
 </section>

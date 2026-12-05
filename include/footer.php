@@ -125,6 +125,8 @@
     </div>
 </div>
 <!--end Modal html  -->
+<?php include __DIR__ . '/project-popup.php'; ?>
+<?php include __DIR__ . '/sticky-card.php'; ?>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.15.0/gsap.min.js"></script>
 
 <script src="/assets/js/jquery-3.3.1.min.js"></script>
@@ -187,6 +189,7 @@
   ];
 
   var wrapper = document.getElementById('owWrapper');
+  if (!wrapper) return; // ye section har page pe nahi hai
 
   function render(cat) {
     var list = cat === 'all' ? projects : projects.filter(function (p) { return p.c === cat; });
@@ -513,6 +516,8 @@
 </script>
 <script>
     (function () {
+  if (!document.getElementById('tmModal')) return; // testimonials sirf kuch pages pe hain
+
   new Swiper('#tmSwiper', {
     loop: true,
     grabCursor: true,
