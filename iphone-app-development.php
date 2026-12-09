@@ -5,78 +5,6 @@
      Uses Raptor's existing assets: assets/css/style.css + assets/js/custom-js.js (Bootstrap 5, toggleFAQ)
      Header/footer = your existing includes. Only the .ios-* rules below are new. -->
 
-<style>
-    .rp-ios { --rp-bg: rgb(0, 27, 40); --rp-bg2: #00131d; --rp-card: rgba(255,255,255,.05); --rp-line: rgba(255,255,255,.14); --rp-accent: #00c2ff; --rp-muted: rgba(255,255,255,.72); }
-    .rp-ios section { background: var(--rp-bg); color: #fff; }
-    .rp-ios section.rp-alt { background: var(--rp-bg2); }
-    .rp-ios p { color: var(--rp-muted); }
-    .rp-ios .text-accent { color: var(--rp-accent); }
-
-    /* 1. Trust bar */
-    .rp-trust-logos { display: grid; grid-template-columns: repeat(6, 1fr); gap: 16px; margin-top: 40px; }
-    .rp-logo { height: 76px; border: 1px solid var(--rp-accent); border-radius: 10px; display: flex; align-items: center; justify-content: center; padding: 12px; background: #fff; }
-    .rp-logo img { max-width: 100%; max-height: 100%; object-fit: contain; }
-    .rp-trust-meta { display: grid; grid-template-columns: repeat(4, auto); justify-content: space-between; gap: 20px; margin-top: 32px; padding-top: 28px; border-top: 1px solid var(--rp-line); }
-    .rp-trust-meta div { font-size: 20px; font-weight: 600; display: flex; align-items: center; gap: 10px; }
-    .rp-trust-meta div span { color: var(--rp-muted); font-weight: 500; }
-    .rp-trust-meta svg { width: 22px; height: 22px; fill: var(--rp-accent); flex: none; }
-
-    /* 2. Achievements */
-    .rp-pill { display: inline-block; padding: 10px 22px; border-radius: 50px; background: rgba(0,194,255,.12); color: var(--rp-accent); font-weight: 600; margin-bottom: 22px; }
-    .rp-badges { display: flex; flex-wrap: wrap; gap: 18px; margin-top: 30px; }
-    .rp-badges img { width: 100px; height: 100px; object-fit: contain; border-radius: 50%; background: #fff; padding: 6px; }
-    .rp-about p { font-size: 16px; line-height: 1.9; margin-bottom: 18px; }
-
-    /* 3. Services */
-    .rp-card { background: var(--rp-card); border: 1px solid var(--rp-line); border-radius: 18px; padding: 34px 30px; height: 100%; transition: background .3s, border-color .3s; }
-    .rp-card:hover, .rp-card.active { background: #0a3550; border-color: var(--rp-accent); }
-    .rp-card:hover p, .rp-card.active p { color: #fff; }
-    .rp-card .ico { width: 64px; height: 64px; border-radius: 50%; background: var(--rp-accent); display: grid; place-items: center; margin-bottom: 22px; }
-    .rp-card .ico svg { width: 30px; height: 30px; stroke: #001b28; fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
-    .rp-card h3 { font-size: 22px; margin-bottom: 14px; color: #fff; }
-    .rp-card p { font-size: 15px; line-height: 1.85; margin: 0; }
-    .rp-head-sub { max-width: 640px; margin: 14px auto 0; }
-
-    @media (max-width: 991px) {
-        .rp-trust-logos { grid-template-columns: repeat(3, 1fr); }
-        .rp-trust-meta { grid-template-columns: repeat(2, auto); justify-content: start; }
-    }
-    @media (max-width: 575px) {
-        .rp-trust-logos { grid-template-columns: repeat(2, 1fr); }
-        .rp-trust-meta { grid-template-columns: 1fr; }
-        .rp-trust-meta div { font-size: 17px; }
-    }
-</style>
-<style>
-    /* Hero + consultation form */
-    .rp-hero.embed-responsive { padding: 140px 0 70px; }
-    .rp-hero .feature-list { justify-content: flex-start; margin: 48px 0 0; }
-    .rp-form-card { max-width: 440px; margin-left: auto; background: #fff; border-radius: 16px; padding: 32px; box-shadow: 0 30px 60px -24px rgba(0,0,0,.6); }
-    .rp-form-card h3 { font-size: 30px; font-weight: 700; line-height: 1.3; color: #14193a; margin: 0 0 14px; }
-    .rp-form-card h3 span { display: block; color: #365bed; }
-    .rp-form-card input[type="text"], .rp-form-card input[type="email"], .rp-form-card input[type="tel"], .rp-form-card textarea { width: 100%; border: 0; border-bottom: 1px solid #c9cede; border-radius: 0; background: linear-gradient(90deg, #2897fc, #365bed) left bottom / 90px 2px no-repeat; padding: 14px 0 10px; font-size: 15px; color: #14193a; outline: none; transition: background-size .3s; }
-    .rp-form-card textarea { height: 62px; resize: vertical; }
-    .rp-form-card input:focus, .rp-form-card textarea:focus { background-size: 100% 2px; }
-    .rp-form-card label.error { display: block; margin: 4px 0 0; font-size: 12px; color: #e5484d; }
-    .rp-form-card .rp-nda { display: flex; align-items: center; gap: 8px; margin: 14px 0 18px; font-size: 14px; color: #333a52; cursor: pointer; }
-    .rp-form-card .rp-send { border: 0; border-radius: 8px; padding: 13px 34px; font-size: 16px; font-weight: 600; color: #fff; cursor: pointer; background: linear-gradient(90deg, #2897fc 0, #365bed 100%); transition: filter .2s; }
-    .rp-form-card .rp-send:hover { filter: brightness(1.1); }
-    .rp-form-card .loader, .rp-form-card .success { display: none; margin-top: 10px; }
-    .rp-form-card div.error { color: #e5484d; font-size: 13px; margin-top: 8px; }
-    @media (max-width: 991px) {
-        .rp-hero.embed-responsive { padding: 110px 0 50px; }
-        .rp-hero .feature-list { justify-content: center; margin: 28px 0 32px; gap: 24px; }
-        .rp-hero .btn-wrapper { justify-content: center; }
-        .rp-hero .btn-wrapper .btn { display: inline-block; text-align: center; padding: 12px 28px; }
-        .rp-hero ul.feature-list { display: flex; }
-        .rp-hero.embed-responsive::before { display: none; }
-        .rp-form-card { margin: 0 auto; }
-    }
-    @media (max-width: 575px) {
-        .rp-form-card { padding: 24px 20px; }
-        .rp-form-card h3 { font-size: 24px; }
-    }
-</style>
 <div class="embed-responsive hero-banner inner-banner-ai rp-hero">
 
     <div class="container">
@@ -135,12 +63,12 @@
 <div class="rp-ios">
 
     <!-- 1. TRUST BAR -->
-    <section class="rp-alt p-100">
+    <section class="rp-alt p-100 white-sec-background">
         <div class="container">
             <div class="row">
                 <div class="col-12 col-xl-10 m-auto text-center">
                     <div class="example center text-center" data-text="Clients">
-                        <h2 class="revai-heading">Trusted by Leaders in Automotive, Healthcare, Fintech &amp; Real Estate</h2>
+                        <h2 class="revai-heading">Trusted by Leaders in <span class="text-accent">Automotive, Healthcare, Fintech</span> &amp; Real Estate</h2>
                     </div>
                 </div>
             </div>
@@ -383,18 +311,7 @@
             </div>
         </div>
 </section>
-<style>
-    .rp-built { background: var(--rp-bg, rgb(0, 27, 40)); color: #fff; }
-    .rp-built p { color: var(--rp-muted, rgba(255,255,255,.72)); }
-    .rp-built .text-accent { color: var(--rp-accent, #00c2ff); }
-    .rp-built .rp-head-sub { max-width: 700px; margin: 14px auto 0; }
-    .rp-num-card { background: var(--rp-card, rgba(255,255,255,.05)); border: 1px solid var(--rp-line, rgba(255,255,255,.14)); border-radius: 14px; padding: 40px 34px; height: 100%; transition: background .3s, border-color .3s; }
-    .rp-num-card:hover { background: #0a3550; border-color: var(--rp-accent, #00c2ff); }
-    .rp-num-card:hover p { color: #fff; }
-    .rp-num-card .num { width: 64px; height: 64px; border-radius: 50%; background: var(--rp-accent, #00c2ff); color: #001b28; font-size: 20px; font-weight: 700; display: grid; place-items: center; margin-bottom: 26px; }
-    .rp-num-card h3 { font-size: 22px; line-height: 1.45; color: var(--rp-accent, #00c2ff); margin-bottom: 16px; }
-    .rp-num-card p { font-size: 15px; line-height: 1.85; margin: 0; }
-</style>
+
 
 <!-- 4. BUILT-TO-PERFORM -->
 <section class="rp-built p-100">
@@ -433,26 +350,10 @@
         </div>
     </div>
 </section>
-<style>
-    .rp-cap { background: var(--rp-bg, rgb(0, 27, 40)); color: #fff; }
-    .rp-cap p { color: rgba(255,255,255,.85); }
-    .rp-cap .rp-head-sub { max-width: 680px; margin: 14px auto 0; font-size: 15px; }
-    .rp-cap-card { position: relative; border-radius: 22px; overflow: hidden; padding: 28px; height: 100%; display: flex; flex-direction: column; gap: 14px;
-        background: linear-gradient(160deg, #003a57 0%, #00212f 100%); border: 1px solid var(--rp-line, rgba(255,255,255,.14)); }
-    /* optional background image: set per card with style="--bg:url('/assets/images/ios/visionos.jpg')" */
-    .rp-cap-card::before { content: ""; position: absolute; inset: 0; background: var(--bg, none) center/cover no-repeat; opacity: .35; z-index: 0; }
-    .rp-cap-card::after { content: ""; position: absolute; inset: 0; background: linear-gradient(160deg, rgba(0,58,87,.85), rgba(0,27,40,.92)); z-index: 0; }
-    .rp-cap-card > * { position: relative; z-index: 1; }
-    .rp-cap-card h3 { font-size: 24px; margin: 0; color: #fff; }
-    .rp-cap-tag { align-self: flex-start; background: rgba(255,255,255,.12); color: var(--rp-accent, #00c2ff); font-weight: 600; font-size: 14px; padding: 9px 16px; border-radius: 10px; }
-    .rp-cap-card > p { font-size: 14.5px; line-height: 1.75; margin: 0; }
-    .rp-cap-built { margin-top: auto; background: rgba(52,66,84,.85); border-radius: 12px; padding: 20px; }
-    .rp-cap-built h4 { font-size: 17px; color: #fff; margin: 0 0 8px; }
-    .rp-cap-built p { font-size: 14px; line-height: 1.7; margin: 0; }
-</style>
+
 
 <!-- 5. iOS CAPABILITIES -->
-<section class="rp-cap p-100">
+<section class="rp-cap p-100 white-sec-background">
     <div class="container">
         <div class="row">
             <div class="col-12 col-xl-10 m-auto text-center">
@@ -515,44 +416,6 @@
     </div>
 </section>
 
-<style>
-    .rp-ind { background: var(--rp-bg, rgb(0, 27, 40)); color: #fff; }
-    .rp-ind .rp-head-sub { max-width: 760px; margin: 14px auto 0; font-size: 15px; color: rgba(255,255,255,.75); }
-    .rp-ind .text-accent { color: var(--rp-accent, #00c2ff); }
-
-    .rp-ind-card { position: relative; display: block; height: 270px; border-radius: 12px; overflow: hidden; color: #fff; text-decoration: none;
-        background: #00212f var(--bg, none) center/cover no-repeat; }
-    .rp-ind-card::before { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,0) 45%, rgba(0,0,0,.9) 100%); transition: opacity .3s; }
-
-    /* bottom label (default state) */
-    .rp-ind-label { position: absolute; left: 0; right: 0; bottom: 0; display: flex; align-items: center; gap: 12px; padding: 18px; transition: opacity .25s; }
-    .rp-ind-ico { width: 44px; height: 44px; border-radius: 50%; background: var(--rp-accent, #00c2ff); display: grid; place-items: center; flex: none; }
-    .rp-ind-ico svg { width: 22px; height: 22px; stroke: #001b28; fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
-    .rp-ind-label b { font-size: 17px; font-weight: 600; }
-    .rp-ind-arrow { width: 22px; height: 22px; border: 1px solid var(--rp-accent, #00c2ff); border-radius: 50%; display: grid; place-items: center; flex: none; }
-    .rp-ind-arrow svg { width: 11px; height: 11px; stroke: var(--rp-accent, #00c2ff); fill: none; stroke-width: 2; }
-
-    /* hover / active panel */
-    .rp-ind-panel { position: absolute; inset: 0; background: #0a2d49; padding: 22px; opacity: 0; transform: translateY(12px); transition: opacity .3s, transform .3s; }
-    .rp-ind-panel .top { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; }
-    .rp-ind-panel .top b { font-size: 17px; line-height: 1.3; font-weight: 600; }
-    .rp-ind-panel p { font-size: 13.5px; line-height: 1.75; margin: 0; color: #fff; }
-
-    .rp-ind-card:hover .rp-ind-panel,
-    .rp-ind-card.active .rp-ind-panel { opacity: 1; transform: none; }
-    .rp-ind-card:hover .rp-ind-label,
-    .rp-ind-card.active .rp-ind-label { opacity: 0; }
-    /* when another card is hovered, the default-open first card closes */
-    .rp-ind-grid:hover .rp-ind-card.active:not(:hover) .rp-ind-panel { opacity: 0; transform: translateY(12px); }
-    .rp-ind-grid:hover .rp-ind-card.active:not(:hover) .rp-ind-label { opacity: 1; }
-
-    /* touch devices: always show the panel */
-    @media (hover: none) {
-        .rp-ind-card .rp-ind-panel { opacity: 1; transform: none; }
-        .rp-ind-card .rp-ind-label { opacity: 0; }
-    }
-    @media (max-width: 575px) { .rp-ind-card { height: 300px; } }
-</style>
 
 <!-- 6. INDUSTRIES -->
 <section class="rp-ind p-100">
@@ -655,23 +518,10 @@
         </div>
     </div>
 </section>
-<style>
-    .rp-value { position: relative; background: var(--rp-bg, rgb(0, 27, 40)) var(--bg, none) center/cover no-repeat; color: #fff; overflow: hidden; }
-    .rp-value::before { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(0,19,29,.92) 0%, rgba(0,27,40,.75) 100%); }
-    .rp-value .container { position: relative; z-index: 1; }
-    .rp-value .text-accent { color: var(--rp-accent, #00c2ff); }
-    .rp-value .revai-heading { text-align: left; }
-    .rp-value-text p { font-size: 17px; line-height: 2; color: #fff; margin-bottom: 22px; }
-    .rp-value-img { text-align: center; }
-    .rp-value-img img { max-width: 100%; height: auto; }
-    @media (max-width: 991px) {
-        .rp-value-text p { font-size: 16px; line-height: 1.85; }
-        .rp-value-img { margin-top: 30px; }
-    }
-</style>
+
 
 <!-- 7. WHAT MAKES OUR iOS SERVICES VALUE-DRIVEN -->
-<section class="rp-value p-100" style="--bg:url('/assets/images/ios/value-bg.jpg')">
+<section class="rp-value p-100 white-sec-background">
     <div class="container">
         <div class="row align-items-center g-5">
             <div class="col-lg-7 rp-value-text">
@@ -689,72 +539,118 @@
         </div>
     </div>
 </section>
-<style>
-    .rp-func { background: var(--rp-bg2, #00131d); color: #fff; }
-    .rp-func .text-accent { color: var(--rp-accent, #00c2ff); }
-    .rp-func .rp-head-sub { max-width: 900px; margin: 14px auto 0; font-size: 16px; line-height: 1.9; color: rgba(255,255,255,.75); }
-    .rp-func-card { background: #0a2d49; padding: 40px 30px 44px; height: 100%; border: 1px solid transparent; transition: border-color .3s, transform .3s; }
-    .rp-func-card:hover { border-color: var(--rp-accent, #00c2ff); transform: translateY(-4px); }
-    .rp-func-card h3 { font-size: 24px; line-height: 1.4; color: #fff; margin: 0; }
-    .rp-func-card hr { width: 150px; height: 3px; border: 0; background: var(--rp-accent, #00c2ff); opacity: 1; margin: 18px 0 26px; }
-    .rp-func-card p { font-size: 16px; line-height: 1.9; color: #fff; margin: 0; }
-</style>
+
 
 <!-- 8. IN-DEMAND FUNCTIONALITIES -->
-<section class="rp-func p-100">
+<section class="ai-service-new-wrapper ai-multi-domain p-100 text_white"
+    style="background: linear-gradient(59.13deg, #001B28 3.58%, #0A405C 97.52%); background-repeat: no-repeat; background-size: cover; background-position: center center;">
     <div class="container">
-        <div class="row">
-            <div class="col-12 col-xl-10 m-auto text-center">
-                <div class="example center text-center" data-text="Technology">
-                    <h2 class="revai-heading">Land in the Mobile Market with Most <span class="text-accent">In-Demand Functionalities</span></h2>
-                </div>
-                <p class="rp-head-sub">Our team of iOS experts includes UI/UX designers, core developers, performance testers, business analysts, and product growth technologists. Combined with new technologies and Apple-influenced trends, we help startups, scaleups, and enterprises get a solution that functions best, engages users, and grows with you.</p>
+        <div class="row mb-4">
+            <div class="col-12 col-md-12 col-lg-11 m-auto text-center">
+                <h2 class="revai-heading">Land in the Mobile Market with Most <span class="text-accent">In-Demand Functionalities</span>
+                </h2>
+                <p class="revai-copy w-100">Our team of iOS experts includes UI/UX designers, core developers, performance testers, business analysts, and product growth technologists. Combined with new technologies and Apple-influenced trends, we help startups, scaleups, and enterprises get a solution that functions best, engages users, and grows with you.
+                </p>
             </div>
         </div>
+        <div class="row">
+            <div class="col-12">
+                <div class="swiper ai_multi_domain_slider">
+                    <div class="swiper-wrapper">
 
-        <div class="row g-4 mt-4">
-            <div class="col-md-6 col-xl-3">
-                <div class="rp-func-card">
-                    <h3>Cloud-Based Hybrid<br>Infrastructure</h3>
-                    <hr>
-                    <p>Leverage cloud tech for seamless data storage, app deployment, and collaboration for adaptability and scalability.</p>
-                </div>
-            </div>
-            <div class="col-md-6 col-xl-3">
-                <div class="rp-func-card">
-                    <h3>AI &amp;<br>ML</h3>
-                    <hr>
-                    <p>Integrate AI/ML for personalized experiences, predictive analytics, and efficient decision-making, improving engagement and insights.</p>
-                </div>
-            </div>
-            <div class="col-md-6 col-xl-3">
-                <div class="rp-func-card">
-                    <h3>5G &amp;<br>IoT</h3>
-                    <hr>
-                    <p>Use 5G and IoT for faster data, lower latency, and advanced features like AR/VR and smart automation.</p>
-                </div>
-            </div>
-            <div class="col-md-6 col-xl-3">
-                <div class="rp-func-card">
-                    <h3>Robotic Process<br>Automation</h3>
-                    <hr>
-                    <p>Implement RPA to automate tasks, boosting productivity and allowing focus on strategic growth initiatives.</p>
+                        <div class="swiper-slide">
+                            <div class="service-list">
+                                <div class="service-item">
+                                    <div class="flex">
+                                        <div class="icon">
+                                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M19.35 10.04A7.49 7.49 0 0012 4C9.11 4 6.6 5.64 5.35 8.04A5.994 5.994 0 000 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96z" fill="#fff"/></svg>
+                                        </div>
+                                        <div class="head">
+                                            <h3>Cloud-Based Hybrid Infrastructure</h3>
+                                        </div>
+                                    </div>
+                                    <p class="mb-0">
+                                        Leverage cloud tech for seamless data storage, app deployment, and collaboration for adaptability and scalability.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <div class="service-list">
+                                <div class="service-item">
+                                    <div class="flex">
+                                        <div class="icon">
+                                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M15 9H9v6h6V9zm-2 4h-2v-2h2v2zm8-2V9h-2V7c0-1.1-.9-2-2-2h-2V3h-2v2h-2V3H9v2H7c-1.1 0-2 .9-2 2v2H3v2h2v2H3v2h2v2c0 1.1.9 2 2 2h2v2h2v-2h2v2h2v-2h2c1.1 0 2-.9 2-2v-2h2v-2h-2v-2h2zm-4 6H7V7h10v10z" fill="#fff"/></svg>
+                                        </div>
+                                        <div class="head">
+                                            <h3>AI &amp; ML</h3>
+                                        </div>
+                                    </div>
+                                    <p class="mb-0">
+                                        Integrate AI/ML for personalized experiences, predictive analytics, and efficient decision-making, improving engagement and insights.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <div class="service-list">
+                                <div class="service-item">
+                                    <div class="flex">
+                                        <div class="icon">
+                                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M1 9l2 2c4.97-4.97 13.03-4.97 18 0l2-2C16.93 2.93 7.08 2.93 1 9zm8 8l3 3 3-3a4.237 4.237 0 00-6 0zm-4-4l2 2a7.074 7.074 0 0110 0l2-2C15.14 9.14 8.87 9.14 5 13z" fill="#fff"/></svg>
+                                        </div>
+                                        <div class="head">
+                                            <h3>5G &amp; IoT</h3>
+                                        </div>
+                                    </div>
+                                    <p class="mb-0">
+                                        Use 5G and IoT for faster data, lower latency, and advanced features like AR/VR and smart automation.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <div class="service-list">
+                                <div class="service-item">
+                                    <div class="flex">
+                                        <div class="icon">
+                                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M22 9V7h-2V5c0-1.1-.9-2-2-2H4c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2v-2h2v-2h-2v-2h2v-2h-2V9h2zm-4 10H4V5h14v14zM6 13h5v4H6v-4zm6-6h4v3h-4V7zM6 7h5v5H6V7zm6 4h4v6h-4v-6z" fill="#fff"/></svg>
+                                        </div>
+                                        <div class="head">
+                                            <h3>Robotic Process Automation</h3>
+                                        </div>
+                                    </div>
+                                    <p class="mb-0">
+                                        Implement RPA to automate tasks, boosting productivity and allowing focus on strategic growth initiatives.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
                 </div>
             </div>
         </div>
     </div>
 </section>
-<style>
-    .rp-biz { background: #072a44; color: #fff; }
-    .rp-biz .text-accent { color: var(--rp-accent, #00c2ff); }
-    .rp-biz .rp-head-sub { max-width: 820px; margin: 14px auto 0; font-size: 16px; line-height: 1.9; color: #fff; }
-    .rp-biz-card { background: #22425a; padding: 40px 28px; height: 100%; text-align: center; border: 1px solid transparent; transition: border-color .3s, background .3s; }
-    .rp-biz-card:hover { background: #2a4f6b; border-color: var(--rp-accent, #00c2ff); }
-    .rp-biz-card h3 { font-size: 22px; font-weight: 500; color: #fff; margin: 0 0 14px; }
-    .rp-biz-card p { font-size: 15px; line-height: 1.7; color: #fff; margin: 0; }
-</style>
 
 <!-- 9. ACCESS NEW BUSINESS POSSIBILITIES -->
+<style>
+    .rp-biz { background: #fff; overflow: hidden; }
+    .rp-biz .revai-heading { color: #14193a; font-size: clamp(30px, 4.2vw, 55px); }
+    .rp-biz .example:after { left: 50%; width: auto; transform: translateX(-50%); white-space: nowrap; text-align: center; font-size: clamp(70px, 11vw, 170px); bottom: -.35em; }
+    .rp-biz .rp-head-sub { color: #3d4561; font-size: 16px; line-height: 1.9; max-width: 760px; }
+    .rp-biz .rp-biz-card { height: 100%; padding: 28px 26px; border: 1px solid #e3e7f5; border-radius: 16px; background: #fff; text-align: left; box-shadow: 0 10px 30px -18px rgba(20, 25, 58, .25); transition: transform .3s, box-shadow .3s, border-color .3s; }
+    .rp-biz .rp-biz-card:hover { transform: translateY(-4px); border-color: #365bed; box-shadow: 0 18px 40px -18px rgba(54, 91, 237, .45); }
+    .rp-biz .rp-biz-card h3 { position: relative; margin: 0 0 12px; padding-top: 16px; font-size: 22px; font-weight: 700; line-height: 1.3; color: #14193a; }
+    .rp-biz .rp-biz-card h3:before { content: ""; position: absolute; top: 0; left: 0; width: 42px; height: 4px; border-radius: 4px; background: linear-gradient(90deg, #2897fc 0, #365bed 100%); }
+    .rp-biz .rp-biz-card p { margin: 0; text-align: left; font-size: 15px; line-height: 1.85; color: #4b5563; }
+    @media (max-width: 575px) { .rp-biz .rp-biz-card { padding: 22px 20px; } .rp-biz .rp-biz-card h3 { font-size: 19px; } }
+</style>
 <section class="rp-biz p-100">
     <div class="container">
         <div class="row">

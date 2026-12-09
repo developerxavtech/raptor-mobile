@@ -15,7 +15,7 @@ if (basename($_SERVER['SCRIPT_NAME']) === 'thankyou.php') { return; }
 .rs-x{flex:none;width:36px;height:36px;display:grid;place-items:center;padding:0;border:0;background:transparent;color:#b9c3e8;font-size:22px;line-height:1;cursor:pointer}
 .rs-x:hover{color:#fff}
 @media (max-width:767px){
-  .rs-card{bottom:10px;width:calc(100% - 20px);flex-wrap:wrap;gap:10px;padding:12px 14px}
+  .rs-card{bottom:74px;width:calc(100% - 20px);flex-wrap:wrap;gap:10px;padding:12px 14px}
   .rs-copy{flex:1 1 100%;padding-right:30px}
   .rs-x{position:absolute;top:4px;right:4px}
 }
@@ -24,7 +24,7 @@ if (basename($_SERVER['SCRIPT_NAME']) === 'thankyou.php') { return; }
 <div class="rs-card" id="rsCard" role="region" aria-label="Free app consultation offer">
   <div class="rs-copy">
     <b>Get a Free App Consultation</b>
-    <span>Have an app idea? Let's help you design, build<br>and launch it on iOS and Android.</span>
+    <span>Have an app idea? Let's help you design, build and launch it on iOS and Android.</span>
   </div>
   <button type="button" class="rs-btn" data-rp-open>Book your free call<i class="fa fa-arrow-right"></i></button>
   <button type="button" class="rs-x" aria-label="Dismiss">&times;</button>
