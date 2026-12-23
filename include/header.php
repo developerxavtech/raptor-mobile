@@ -21,6 +21,7 @@ $description = $meta[$currentPath]['description'] ?? "Leading mobile app develop
 
 <title><?php echo htmlspecialchars($title); ?></title>
 <meta name="description" content="<?php echo htmlspecialchars($description); ?>">
+<?php if (!empty($canonical)) { ?><link rel="canonical" href="<?php echo htmlspecialchars($canonical); ?>"><?php } ?>
 
    
         <meta name="author" content="<?php echo WEBSITE_NAME; ?>">
@@ -199,6 +200,10 @@ fbq('track', 'PageView');
                                                         <a class="dropdown-item" href="/services/startups">
                                                         <img loading="lazy" alt="<?php echo WEBSITE_NAME; ?>" class src="/assets/svg/rocket.svg">
                                                         <span>Startups<small>Taking Startups To New Heights.</small></span>
+                                                        </a>
+                                                        <a class="dropdown-item" href="/flutter-app-development">
+                                                        <img loading="lazy" alt="<?php echo WEBSITE_NAME; ?>" class src="/assets/svg/app-development.svg">
+                                                        <span>Flutter App Development<small>iOS and Android From One Codebase.</small></span>
                                                         </a>
                                                     </div>
                                                 </div>
@@ -549,6 +554,9 @@ fbq('track', 'PageView');
                                 </li>
                                 <li class="nav-item">
                                     <a href="/services/startups" class="nav-link">Startups</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a href="/flutter-app-development" class="nav-link">Flutter App Development</a>
                                 </li>
                             </ul>
                         </div>
