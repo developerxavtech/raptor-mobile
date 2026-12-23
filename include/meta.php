@@ -6,6 +6,11 @@ $meta = [
         "description" => "Raptor Mobile Apps is a mobile app development company in the USA, building custom iOS, Android and cross-platform apps. Get a free project consultation."
     ],
     
+    "/flutter-app-development" => [
+        "title" => "Flutter App Development Company USA | Raptor Mobile Apps",
+        "description" => "Flutter app development services for iOS, Android and web from one codebase. Design, build, launch and support with Raptor Mobile Apps."
+    ],
+    
     "/services/application-development" => [
         "title" => "Custom Mobile App Development Services | Raptor Mobile Apps",
         "description" => "Looking for expert app developers? Our mobile app development services in the USA deliver custom high-quality Android & iOS apps on time and on budget."
