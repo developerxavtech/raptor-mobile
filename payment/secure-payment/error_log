@@ -1,0 +1,8 @@
+[18-Dec-2026 18:32:15 UTC] PHP Warning:  Undefined array key "currency" in /home/raptormobileapps/public_html/payment/secure-payment/index.php on line 25
+[18-Dec-2026 18:32:15 UTC] PHP Warning:  Undefined array key "currency" in /home/raptormobileapps/public_html/payment/secure-payment/index.php on line 29
+[18-Dec-2026 18:32:15 UTC] PHP Warning:  Undefined array key "amount" in /home/raptormobileapps/public_html/payment/secure-payment/index.php on line 87
+[18-Dec-2026 18:32:15 UTC] PHP Warning:  Undefined array key "amount" in /home/raptormobileapps/public_html/payment/secure-payment/index.php on line 146
+[18-Dec-2026 18:32:15 UTC] PHP Fatal error:  Uncaught TypeError: Unsupported operand types: string * int in /home/raptormobileapps/public_html/payment/secure-payment/index.php:146
+Stack trace:
+#0 {main}
+  thrown in /home/raptormobileapps/public_html/payment/secure-payment/index.php on line 146
