@@ -75,7 +75,7 @@ section .light {
   color: #fff !important;
 }
 
-header .inner-header h1:first-child {
+.inner-header h1:first-child {
   padding: 50px 0 0;
 }
 
@@ -277,7 +277,7 @@ footer .social-icons {
   margin-top: 8px;
 }
 
-header .inner-header {
+.inner-header {
   text-align: center;
   max-height: initial;
   margin: 0;
@@ -289,7 +289,7 @@ header .inner-header {
   min-height: 708px;
 }
 
-header .inner-header.inner-bg {
+.inner-header.inner-bg {
   background: url(../images/inner-bg/ecommerce-solutions-bg.png) no-repeat top center;
 }
 
@@ -1302,7 +1302,7 @@ section.inner-content {
   padding: 60px 0;
 }
 
-header.inner-header {
+.inner-header {
   width: 100%;
   height: 100vh;
   position: relative;
@@ -1311,7 +1311,7 @@ header.inner-header {
   min-height: 708px;
 }
 
-header.inner-header.inner-bg {
+.inner-header.inner-bg {
   background: url(../images/inner-bg/ecommerce-solutions-bg.png)no-repeat top center;
 }
 
@@ -2273,7 +2273,7 @@ header.contact .navbar-text {
   top: 0;
   right: 0;
   left: 0;
-  z-index: 99999 !important;
+  z-index: 1030 !important;
 }
 
 .contact-bnr-sec .row {
@@ -3750,7 +3750,7 @@ section#blog-content .main-content ul li p {
   margin: 0;
 }
 
-header .inner-header:before {
+.inner-header:before {
   content: "";
   position: absolute;
   width: 100%;
@@ -10390,7 +10390,7 @@ h2.text-start.how-we-turn {
 
 /* ---------- PAGE-SPECIFIC STYLES (moved from inline <style> in .php pages) ---------- */
 
-.blog-detail-page header .inner-header:before {
+.blog-detail-page .inner-header:before {
   top: 0;
 }
 
@@ -10488,7 +10488,7 @@ h2.text-start.how-we-turn {
   padding: 150px 0 100px;
 }
 
-.blog-list-page header .inner-header:before {
+.blog-list-page .inner-header:before {
   top: 0;
 }
 

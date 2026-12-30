@@ -8,6 +8,11 @@ RewriteRule ^ /%1 [NC,L,R=301]
 # ✅ sitemap.xml → sitemap.php
 RewriteRule ^sitemap\.xml$ sitemap.php [L]
 
+# ✅ /services: folder and services.php share a name, so Apache sent /services → /services/ (403).
+#    Serve services.php directly instead.
+RewriteRule ^services/$ /services [R=301,L]
+RewriteRule ^services$ services.php [L]
+
 # ✅ Internally map clean URLs → .php
 RewriteCond %{REQUEST_FILENAME}.php -f
 RewriteRule ^ %{REQUEST_URI}.php [NC,L]

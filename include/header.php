@@ -163,6 +163,14 @@ fbq('track', 'PageView');
                                             <div class="col-md-6 py-5">
                                                 <div class="row no-gutters">
                                                     <div class="col-6">
+                                                        <a class="dropdown-item" href="/mobile-app-development-company">
+                                                        <img loading="lazy" alt="<?php echo WEBSITE_NAME; ?>" class src="/assets/svg/app-development.svg">
+                                                        <span>Mobile App Development<small>Custom iOS and Android Apps.</small></span>
+                                                        </a>
+                                                        <a class="dropdown-item" href="/android-app-development">
+                                                        <img loading="lazy" alt="<?php echo WEBSITE_NAME; ?>" class src="/assets/svg/app-development.svg">
+                                                        <span>Android App Development<small>Native Apps for Android Devices.</small></span>
+                                                        </a>
                                                         <a class="dropdown-item" href="/services/application-development">
                                                         <img loading="lazy" alt="<?php echo WEBSITE_NAME; ?>" class src="/assets/svg/app-development.svg">
                                                         <span>Application Development<small>Custom Mobile App Development Services.</small></span>
@@ -185,6 +193,10 @@ fbq('track', 'PageView');
                                                         </a>
                                                     </div>
                                                     <div class="col-6">
+                                                        <a class="dropdown-item" href="/ai-development-services">
+                                                        <img loading="lazy" alt="<?php echo WEBSITE_NAME; ?>" class src="/assets/svg/data.svg">
+                                                        <span>AI Development Services<small>AI Agents, Chatbots and Automation.</small></span>
+                                                        </a>
                                                         <a class="dropdown-item" href="/services/mvp-development">
                                                         <img loading="lazy" alt="<?php echo WEBSITE_NAME; ?>" class src="/assets/svg/mvp.svg">
                                                         <span>MVP Development<small>MVP Product Development.</small></span>
@@ -531,6 +543,15 @@ fbq('track', 'PageView');
                         </a>
                         <div class="collapse" id="submenu1" aria-expanded="false" role="submenu">
                             <ul class="flex-column nav">
+                                <li class="nav-item">
+                                    <a href="/mobile-app-development-company" class="nav-link">Mobile App Development</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a href="/android-app-development" class="nav-link">Android App Development</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a href="/ai-development-services" class="nav-link">AI Development Services</a>
+                                </li>
                                 <li class="nav-item">
                                     <a href="/services/application-development" class="nav-link">Application Development</a>
                                 </li>

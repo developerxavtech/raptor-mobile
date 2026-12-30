@@ -1,17 +1,28 @@
-<?php include '../include/header.php'; ?>
-<div id="about-header" class="inner-header about-process-banner d-flex align-items-center">
+<?php include '../include/header.php'; ?><link rel="stylesheet" href="/assets/css/legacy-modern.css">
+
+<div class="embed-responsive hero-banner lm-hero">
     <div class="container">
-        <div class="row align-items-center justify-content-center text-center py-5">
-            <div class="col-md-8 center" data-aos="fade-right">
-                <h1 class="bold">Our Development Process</h1>
-                <p class="hero">All of our services are focused on increasing brand visibility on the market by utilizing cutting-edge technology and our production know-how. We have a group of skilled technologists who have a track record of strategically preparing to generate astronomical amounts of revenue.</p>
-                <a href="/contact" class="btn btn-white hvr-ripple-out">Tell Us Your Project</a>
+        <div class="row h-100">
+            <div class="col-lg-8 mt-auto mb-auto">
+                <div class="section-heading bann-cont">
+                    <h1>Our Development Process</h1>
+                    <p>All of our services are focused on increasing brand visibility on the market by utilizing cutting-edge technology and our production know-how. We have a group of skilled technologists who have a track record of strategically preparing to generate astronomical amounts of revenue.</p>
+                    <div class="btn-wrapper">
+                        <a href="/contact" class="btn btn-gr">Tell Us Your Project</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 mt-auto">
+                <ul class="feature-list">
+                    <li><img src="/assets/images/award/cluch.webp" alt="Clutch"></li>
+                    <li><img src="/assets/images/award/inc.webp" alt="Inc. 5000"></li>
+                    <li><img src="/assets/images/award/dot-com.webp" alt="dotCOMM Awards"></li>
+                </ul>
             </div>
         </div>
     </div>
 </div>
-<div class="scroll-wrap"><a class="scroll bounce" href="#" onclick="scrollDown()"></a></div>
-</header>
+
 <section id="process-grid" class="black inner-content ecom-bg-1">
     <div class="container">
         <div class="row m-0">

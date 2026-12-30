@@ -1,28 +1,31 @@
-<?php include '../include/header.php'; ?>
-<div class="inner-header design-consultuncy-banner d-flex align-items-center">
+<?php include '../include/header.php'; ?><link rel="stylesheet" href="/assets/css/legacy-modern.css">
+
+<div class="embed-responsive hero-banner lm-hero">
     <div class="container">
-        <div class="row align-items-center py-5">
-            <div class="col-md-6" data-aos="fade-right">
-                <h1 class="light text-capitalize">Professional Strategic</h1>
-                <h1 class="bold">Development Solutions</h1>
-                <p class="hero">To assist organizations to maximize the value of their services and products, <?php echo WEBSITE_NAME; ?> provides comprehensive strategic design and development solutions.</p>
-                <a href="/contact" class="btn btn-white hvr-ripple-out">Discuss your Plan</a>
-                <div class="inner_icons">
+        <div class="row h-100 align-items-center">
+            <div class="col-lg-6 mt-auto mb-auto">
+                <div class="section-heading bann-cont">
+                    <h1>Professional Strategic <span class="text-accent">Development Solutions</span></h1>
+                    <p>To assist organizations to maximize the value of their services and products, <?php echo WEBSITE_NAME; ?> provides comprehensive strategic design and development solutions.</p>
+                    <div class="btn-wrapper">
+                        <a href="/contact" class="btn btn-gr">Discuss your Plan</a>
+                    </div>
+                    <div class="inner_icons">
                     <img src="../assets/images/android.svg">
                     <img src="../assets/images/angular.svg">
                     <img src="../assets/images/apple.svg">
                     <img src="../assets/images/flutter.svg">
                     <img src="../assets/images/react-native.svg">
                 </div>
+                </div>
             </div>
-            <div class="col-md-4 offset-md-2" data-aos="fade-left">
+            <div class="col-lg-5 offset-lg-1 mt-auto mb-auto lm-form-col">
                 <?php include '../include/service-banner-form.php'; ?>
             </div>
         </div>
     </div>
 </div>
-<div class="scroll-wrap"><a class="scroll bounce" href="#" onclick="scrollDown()"></a></div>
-</header>
+
 <section id="inner-content" class="black inner-content ecom-bg-1">
     <div class="container">
         <div class="row align-items-center px-lg-5 pb-5 pb-lg-0">

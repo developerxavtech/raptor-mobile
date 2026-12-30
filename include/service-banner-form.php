@@ -35,7 +35,7 @@
             <div class="form-group agre-buton ">
                 <button type="submit" name="send_data" class="btn custom-btn1 ">Submit</button>
               	<div class="loader">
-                   	<img src="loader.gif">
+                   	<img src="/loader.gif">
                 </div>
                 <div class="success"></div>
                 <div class="error"></div>

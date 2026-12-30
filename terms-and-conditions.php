@@ -1,14 +1,17 @@
-<?php include 'include/header.php'; ?>
-<div class="inner-header inner-bg d-flex align-items-center">
+<?php include 'include/header.php'; ?><link rel="stylesheet" href="/assets/css/legacy-modern.css">
+
+<div class="embed-responsive hero-banner lm-hero lm-hero-compact">
     <div class="container">
-        <div class="row align-items-center justify-content-center text-center py-5">
-            <div class="col-md-8 center aos-init aos-animate" data-aos="fade-right">
-                <h1 class="bold">Terms & Conditions</h1>
+        <div class="row h-100">
+            <div class="col-lg-9 mt-auto mb-auto">
+                <div class="section-heading bann-cont">
+                    <h1>Terms & Conditions</h1>
+                </div>
             </div>
         </div>
     </div>
 </div>
-</header>
+
 <section id="inner-content" class="inner-content">
     <div class="container">
         <div class="row align-items-center">

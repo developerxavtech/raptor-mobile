@@ -1,6 +1,3 @@
-<title>Android App Development Services | Raptor Mobile Apps</title>
-<meta name="description" content="Build custom AI agents, chatbots, LLM applications, and automation solutions with Raptor Mobile Apps. Explore our AI development services.">
-
 <?php include 'include/header.php'; ?>
 <div class="embed-responsive hero-banner inner-banner-ai and-bg">
     <div class="container">

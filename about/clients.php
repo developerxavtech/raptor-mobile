@@ -1,17 +1,28 @@
-<?php include '../include/header.php'; ?>
-<div id="about-header" class="inner-header inner-bg d-flex align-items-center">
+<?php include '../include/header.php'; ?><link rel="stylesheet" href="/assets/css/legacy-modern.css">
+
+<div class="embed-responsive hero-banner lm-hero">
     <div class="container">
-        <div class="row align-items-center justify-content-center text-center py-5">
-            <div class="col-md-8 center" data-aos="fade-right">
-                <h1 class="bold">Our Clients Made Us Who We Are</h1>
-                <p class="hero">Over the two decades, we have helped countless startups, small businesses, and enterprises become industry leaders.</p>
-                <a href="/contact" class="btn btn-white hvr-ripple-out">Discuss your Idea</a>
+        <div class="row h-100">
+            <div class="col-lg-8 mt-auto mb-auto">
+                <div class="section-heading bann-cont">
+                    <h1>Our Clients Made Us Who We Are</h1>
+                    <p>Over the two decades, we have helped countless startups, small businesses, and enterprises become industry leaders.</p>
+                    <div class="btn-wrapper">
+                        <a href="/contact" class="btn btn-gr">Discuss your Idea</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 mt-auto">
+                <ul class="feature-list">
+                    <li><img src="/assets/images/award/cluch.webp" alt="Clutch"></li>
+                    <li><img src="/assets/images/award/inc.webp" alt="Inc. 5000"></li>
+                    <li><img src="/assets/images/award/dot-com.webp" alt="dotCOMM Awards"></li>
+                </ul>
             </div>
         </div>
     </div>
 </div>
-<div class="scroll-wrap"><a class="scroll bounce" href="#" onclick="scrollDown()"></a></div>
-</header>
+
 <section id="clients-grid" class="black inner-content ecom-bg-1">
     <div class="container">
         <div class="row justify-content-center">

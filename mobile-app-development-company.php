@@ -1,10 +1,4 @@
-<title>Mobile App Development Company in USA | Raptor Mobile Apps</title>
-<meta name="description" content="Raptor Mobile Apps offers custom mobile app development services in the USA for iOS, Android, and cross-platform apps. Discuss your project with our experts.">
-
 <?php include 'include/header.php'; ?>
-
-</head>
-<body>
 
 <div class="mad-page">
 

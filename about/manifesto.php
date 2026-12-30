@@ -1,17 +1,28 @@
-<?php include '../include/header.php'; ?>
-<div id="about-header" class="inner-header about-manifesto-banner d-flex align-items-center">
+<?php include '../include/header.php'; ?><link rel="stylesheet" href="/assets/css/legacy-modern.css">
+
+<div class="embed-responsive hero-banner lm-hero">
     <div class="container">
-        <div class="row align-items-center justify-content-center text-center py-5">
-            <div class="col-md-8 center" data-aos="fade-right">
-                <h1 class="bold">Manifesto</h1>
-                <p class="hero">Shaping The Future Of Businesses Through Top-Of-The-Line Digital Solutions.</p>
-                <a href="/contact" class="btn btn-white hvr-ripple-out">Let’s Talk</a>
+        <div class="row h-100">
+            <div class="col-lg-8 mt-auto mb-auto">
+                <div class="section-heading bann-cont">
+                    <h1>Manifesto</h1>
+                    <p>Shaping The Future Of Businesses Through Top-Of-The-Line Digital Solutions.</p>
+                    <div class="btn-wrapper">
+                        <a href="/contact" class="btn btn-gr">Let’s Talk</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 mt-auto">
+                <ul class="feature-list">
+                    <li><img src="/assets/images/award/cluch.webp" alt="Clutch"></li>
+                    <li><img src="/assets/images/award/inc.webp" alt="Inc. 5000"></li>
+                    <li><img src="/assets/images/award/dot-com.webp" alt="dotCOMM Awards"></li>
+                </ul>
             </div>
         </div>
     </div>
 </div>
-<div class="scroll-wrap"><a class="scroll bounce" href="#" onclick="scrollDown()"></a></div>
-</header>
+
 <section id="inner-content" class="black inner-content ecom-bg-1">
     <div class="container">
         <div class="row align-items-center">

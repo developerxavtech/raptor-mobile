@@ -1,19 +1,22 @@
 <?php $body_class = 'blog-detail-page'; ?>
-<?php include '../include/header.php'; ?>
+<?php include '../include/header.php'; ?><link rel="stylesheet" href="/assets/css/legacy-modern.css">
 
-<div id="about-header" class="inner-header about-testimonils-banner d-flex align-items-center">
+
+<div class="embed-responsive hero-banner lm-hero lm-hero-compact">
     <div class="container">
-        <div class="row align-items-center justify-content-center text-center py-5">
-            <div class="col-md-8 center aos-init aos-animate" data-aos="fade-right">
-                <div class="blog-meta mb-3" data-aos="fade-up">
+        <div class="row h-100">
+            <div class="col-lg-9 mt-auto mb-auto">
+                <div class="section-heading bann-cont">
+                    <div class="blog-meta mb-3" data-aos="fade-up">
                     <span class="badge badge-pill badge-primary px-3 py-2">App Strategy</span>
                     <span class="ml-3">May 08, 2026</span>
                 </div>
-                <h1 class="bold large-fs mb-4" data-aos="fade-up" data-aos-delay="100">Types of Mobile Apps: Native vs Hybrid vs Web Apps Explained</h1>
-                <div class="author-info d-flex align-items-center justify-content-center" data-aos="fade-up" data-aos-delay="200">
+                    <h1>Types of Mobile Apps: Native vs Hybrid vs Web Apps Explained</h1>
+                    <div class="author-info d-flex align-items-center" data-aos="fade-up" data-aos-delay="200">
                     <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&q=80&w=150"
                         alt="Author" class="rounded-circle mr-2" width="40" height="40">
                     <span>By <strong>Raptor Team</strong></span>
+                </div>
                 </div>
             </div>
         </div>

@@ -1,27 +1,31 @@
-<?php include '../include/header.php'; ?>
-<div class="inner-header d-flex align-items-center game-development-banner">
+<?php include '../include/header.php'; ?><link rel="stylesheet" href="/assets/css/legacy-modern.css">
+
+<div class="embed-responsive hero-banner lm-hero">
     <div class="container">
-        <div class="row align-items-center py-5">
-            <div class="col-md-6" data-aos="fade-right">
-                <h1 class="bold text-capitalize">Custom Web Application Development Services in USA</h1>
-                <p class="hero">To give our clients a custom gaming app, <?php echo WEBSITE_NAME; ?> offers professional gaming app development services in the USA. VR and AR integration is now being added to gaming apps to make them very engaging and immersive.</p>
-                <a href="/contact" class="btn btn-white hvr-ripple-out">Discuss Your Plan</a>
-                <div class="inner_icons">
+        <div class="row h-100 align-items-center">
+            <div class="col-lg-6 mt-auto mb-auto">
+                <div class="section-heading bann-cont">
+                    <h1>Custom Web Application Development Services in USA</h1>
+                    <p>To give our clients a custom gaming app, <?php echo WEBSITE_NAME; ?> offers professional gaming app development services in the USA. VR and AR integration is now being added to gaming apps to make them very engaging and immersive.</p>
+                    <div class="btn-wrapper">
+                        <a href="/contact" class="btn btn-gr">Discuss Your Plan</a>
+                    </div>
+                    <div class="inner_icons">
                     <img src="../assets/images/android.svg">
                     <img src="../assets/images/angular.svg">
                     <img src="../assets/images/apple.svg">
                     <img src="../assets/images/flutter.svg">
                     <img src="../assets/images/react-native.svg">
                 </div>
+                </div>
             </div>
-            <div class="col-md-4 offset-md-2" data-aos="fade-left">
+            <div class="col-lg-5 offset-lg-1 mt-auto mb-auto lm-form-col">
                 <?php include '../include/service-banner-form.php'; ?>
             </div>
         </div>
     </div>
 </div>
-<div class="scroll-wrap"><a class="scroll bounce" href="#" onclick="scrollDown()"></a></div>
-</header>
+
 <section id="inner-content" class="black inner-content ecom-bg-1">
     <div class="container">
         <div class="row align-items-center px-lg-5 pb-5 pb-lg-0">

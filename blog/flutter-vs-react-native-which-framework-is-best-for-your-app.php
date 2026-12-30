@@ -1,15 +1,19 @@
-<?php include '../include/header.php'; ?>
-<div id="about-header" class="inner-header about-testimonils-banner d-flex align-items-center">
-<div class="container">
-<div class="row align-items-center justify-content-center text-center py-5">
-<div class="col-md-8 center aos-init aos-animate" data-aos="fade-right">
-<div class="blog-meta mb-3" data-aos="fade-up"><span class="badge badge-pill badge-primary px-3 py-2">Tech Trends</span> <span class="ml-3">February 25, 2026</span></div>
-<h1 class="bold large-fs mb-4" data-aos="fade-up" data-aos-delay="100">Flutter vs React Native: Which Framework Is Best for Your App</h1>
-<div class="author-info d-flex align-items-center justify-content-center" data-aos="fade-up" data-aos-delay="200"><img class="rounded-circle mr-2" src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&amp;fit=crop&amp;q=80&amp;w=150" alt="Author" width="40" height="40" /> By <strong>Raptor Team</strong></div>
+<?php include '../include/header.php'; ?><link rel="stylesheet" href="/assets/css/legacy-modern.css">
+
+<div class="embed-responsive hero-banner lm-hero lm-hero-compact">
+    <div class="container">
+        <div class="row h-100">
+            <div class="col-lg-9 mt-auto mb-auto">
+                <div class="section-heading bann-cont">
+                    <div class="blog-meta mb-3" data-aos="fade-up"><span class="badge badge-pill badge-primary px-3 py-2">Tech Trends</span> <span class="ml-3">February 25, 2026</span></div>
+                    <h1>Flutter vs React Native: Which Framework Is Best for Your App</h1>
+                    <div class="author-info d-flex align-items-center" data-aos="fade-up" data-aos-delay="200"><img class="rounded-circle mr-2" src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&amp;fit=crop&amp;q=80&amp;w=150" alt="Author" width="40" height="40" /> By <strong>Raptor Team</strong></div>
+                </div>
+            </div>
+        </div>
+    </div>
 </div>
-</div>
-</div>
-</div>
+
 <section id="blog-content" class="bg-white py-5">
 <div class="container">
 <div class="row">

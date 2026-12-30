@@ -1,14 +1,18 @@
-<?php include 'include/header.php'; ?>
-<div class="inner-header inner-bg d-flex align-items-center">
+<?php include 'include/header.php'; ?><link rel="stylesheet" href="/assets/css/legacy-modern.css">
+
+<div class="embed-responsive hero-banner lm-hero">
     <div class="container">
-        <div class="row align-items-center py-5">
-            <div class="col-md-6" data-aos="fade-right">
-                <h1 class="light text-capitalize">POWERFUL APPLICATIONS</h1>
-                <h1 class="bold">That Give Your Business a Competitive Edge</h1>
-                <p class="hero my-5">Our prime motive is to create applications that help businesses reach new heights of success.</p>
-                <a href="/contact" class="btn btn-white hvr-ripple-out">Discuss Your Project</a>
+        <div class="row h-100 align-items-center">
+            <div class="col-lg-6 mt-auto mb-auto">
+                <div class="section-heading bann-cont">
+                    <h1>POWERFUL APPLICATIONS <span class="text-accent">That Give Your Business a Competitive Edge</span></h1>
+                    <p>Our prime motive is to create applications that help businesses reach new heights of success.</p>
+                    <div class="btn-wrapper">
+                        <a href="/contact" class="btn btn-gr">Discuss Your Project</a>
+                    </div>
+                </div>
             </div>
-            <div class="col-md-6" data-aos="fade-left">
+            <div class="col-lg-5 offset-lg-1 mt-auto mb-auto lm-img-col text-center">
                 <div class="bounce">
                     <img alt="<?php echo WEBSITE_NAME; ?>" class="img-fluid" src="assets/images/services/services.png">
                 </div>
@@ -16,8 +20,7 @@
         </div>
     </div>
 </div>
-<div class="scroll-wrap"><a class="scroll bounce" href="#" onclick="scrollDown()"></a></div>
-</header>
+
 <section id="services-section" class="black inner-content ecom-bg-1 mobile-ser">
     <div class="container">
         <div class="row align-items-center px-0 px-lg-5">

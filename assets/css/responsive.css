@@ -766,7 +766,7 @@
         margin: 0 auto
     }
 
-    header .inner-header {
+    .inner-header {
         text-align: center;
         max-height: 50vh;
         min-height: 600px
@@ -792,11 +792,11 @@
         font-size: 27px
     }
 
-    header .inner-header h1:first-child {
+    .inner-header h1:first-child {
         padding: 50px 0 0
     }
 
-    header .inner-header {
+    .inner-header {
         text-align: center;
         max-height: initial;
         min-height: inherit;

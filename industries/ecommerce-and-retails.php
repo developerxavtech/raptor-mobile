@@ -1,28 +1,31 @@
-<?php include '../include/header.php'; ?>
-<div class="inner-header  d-flex align-items-center industry-ecommerce-banner">
+<?php include '../include/header.php'; ?><link rel="stylesheet" href="/assets/css/legacy-modern.css">
+
+<div class="embed-responsive hero-banner lm-hero">
     <div class="container">
-        <div class="row align-items-center py-5">
-            <div class="col-md-6" data-aos="fade-right">
-                <h1 class="light text-capitalize">Best </h1>
-                <h1 class="bold">Retail App Development Agency</h1>
-                <p class="hero"><?php echo WEBSITE_NAME; ?> in the USA is renowned for providing the most innovative and excellent retail app development services. The best way for retail firms to engage clients and boost sales is to create a fully functional mobile app.</p>
-                <a href="/contact.php" class="btn btn-white hvr-ripple-out">Discuss your Plan</a>
-                <div class="inner_icons">
+        <div class="row h-100 align-items-center">
+            <div class="col-lg-6 mt-auto mb-auto">
+                <div class="section-heading bann-cont">
+                    <h1>Best <span class="text-accent">Retail App Development Agency</span></h1>
+                    <p><?php echo WEBSITE_NAME; ?> in the USA is renowned for providing the most innovative and excellent retail app development services. The best way for retail firms to engage clients and boost sales is to create a fully functional mobile app.</p>
+                    <div class="btn-wrapper">
+                        <a href="/contact.php" class="btn btn-gr">Discuss your Plan</a>
+                    </div>
+                    <div class="inner_icons">
                     <img src="../assets/images/android.svg">
                     <img src="../assets/images/angular.svg">
                     <img src="../assets/images/apple.svg">
                     <img src="../assets/images/flutter.svg">
                     <img src="../assets/images/react-native.svg">
                 </div>
+                </div>
             </div>
-            <div class="col-md-4 offset-md-2" data-aos="fade-left">
+            <div class="col-lg-5 offset-lg-1 mt-auto mb-auto lm-form-col">
                 <?php include '../include/service-banner-form.php'; ?>
             </div>
         </div>
     </div>
 </div>
-<div class="scroll-wrap"><a class="scroll bounce" href="#" onclick="scrollDown()"></a></div>
-</header>
+
 <section id="inner-content advertising-start" class="black inner-content advertising-start">
     <div class="container">
         <div class="row flex-column-reverse flex-md-row align-items-center">
@@ -36,7 +39,7 @@
         </div>
     </div>
 </section>
-<section id="advertising" class="inner-content black">
+<section id="industry-features" class="inner-content black">
     <div class="container">
         <div class="row">
             <div class="col-md-12 col-lg-10 text-center mx-auto">

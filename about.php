@@ -1,13 +1,18 @@
-<?php include 'include/header.php'; ?>
-<div id="about-header" class="inner-header inner-bg d-flex align-items-center">
+<?php include 'include/header.php'; ?><link rel="stylesheet" href="/assets/css/legacy-modern.css">
+
+<div class="embed-responsive hero-banner lm-hero">
     <div class="container">
-        <div class="row align-items-center py-5">
-            <div class="col-md-6" data-aos="fade-right">
-                <h1 class="bold large-fs">About Us</h1>
-                <p class="hero mb-4"><?php echo WEBSITE_NAME; ?> is a USA-based full stack mobile app development company. We provide cutting-edge mobile app solutions for all product- and service-based sectors to boost productivity, increase consumer engagement, and foster brand loyalty.</p>
-                <a href="/contact" class="btn btn-white hvr-ripple-out">Discuss your Idea</a>
+        <div class="row h-100 align-items-center">
+            <div class="col-lg-6 mt-auto mb-auto">
+                <div class="section-heading bann-cont">
+                    <h1>About Us</h1>
+                    <p><?php echo WEBSITE_NAME; ?> is a USA-based full stack mobile app development company. We provide cutting-edge mobile app solutions for all product- and service-based sectors to boost productivity, increase consumer engagement, and foster brand loyalty.</p>
+                    <div class="btn-wrapper">
+                        <a href="/contact" class="btn btn-gr">Discuss your Idea</a>
+                    </div>
+                </div>
             </div>
-            <div class="col-md-6" data-aos="fade-left">
+            <div class="col-lg-5 offset-lg-1 mt-auto mb-auto lm-img-col text-center">
                 <div class="bounce">
                     <img alt="<?php echo WEBSITE_NAME; ?>" class="img-fluid" src="assets/images/about/about-us.webp">
                 </div>
@@ -15,8 +20,7 @@
         </div>
     </div>
 </div>
-<div class="scroll-wrap"><a class="scroll bounce" href="#" onclick="scrollDown()"></a></div>
-</header>
+
 <section id="inner-content" class="black inner-content ecom-bg-1">
     <div class="container">
         <div class="row align-items-center px-5">
@@ -32,35 +36,35 @@
         <div class="row align-items-center py-5">
             <div class="offset-md-1 col-md-10">
                 <div class="icon-w-text d-flex flex-wrap flex-md-nowrap align-items-center mt-5" data-aos="fade-left" data-aos-offset="50" data-aos-delay="50">
-                    <!--<img alt="<?php echo WEBSITE_NAME; ?>" src="assets/images/about/ab-icon-1.png">-->
+                    <!--<span class="lm-icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#365bed" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg></span>-->
                     <div class="pt-3 pt-md-0 pl-0 pl-md-3">
                         <h2 class="inner-heading">Mission</h2>
                         <p>Using innovative and cutting-edge app technologies, we help businesses grow from the ground up and set them up for greater success.</p>
                     </div>
                 </div>
                 <div class="icon-w-text d-flex flex-wrap flex-md-nowrap align-items-center mt-5" data-aos="fade-left" data-aos-offset="100" data-aos-delay="100">
-                    <!--<img alt="<?php echo WEBSITE_NAME; ?>" src="assets/images/about/ab-icon-2.png">-->
+                    <!--<span class="lm-icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#365bed" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></span>-->
                     <div class="pt-3 pt-md-0 pl-0 pl-md-3">
                         <h2 class="inner-heading">Vision</h2>
                         <p>To become the no. 1 app development design company in the USA by incorporating impressive digital solutions.</p>
                     </div>
                 </div>
                 <div class="icon-w-text d-flex flex-wrap flex-md-nowrap align-items-center mt-5" data-aos="fade-left" data-aos-offset="150" data-aos-delay="150">
-                    <!--<img alt="<?php echo WEBSITE_NAME; ?>" src="assets/images/about/ab-icon-3.png">-->
+                    <!--<span class="lm-icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#365bed" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><circle cx="17.5" cy="9" r="2.5"/><path d="M16 14.2c3 .2 5.5 2.3 5.5 5.8"/></svg></span>-->
                     <div class="pt-3 pt-md-0 pl-0 pl-md-3">
                         <h2 class="inner-heading">Equal Opportunity Employer</h2>
                         <p>We believe in equal chances for all of our employees and encourage them to pursue career and personal development. More over half of our leadership team, as well as our whole team, are accomplished business and technology women.</p>
                     </div>
                 </div>
                 <div class="icon-w-text d-flex flex-wrap flex-md-nowrap align-items-center mt-5" data-aos="fade-left" data-aos-offset="200" data-aos-delay="200">
-                    <!--<img alt="<?php echo WEBSITE_NAME; ?>" src="assets/images/about/ab-icon-4.png">-->
+                    <!--<span class="lm-icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#365bed" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6l8-3z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></span>-->
                     <div class="pt-3 pt-md-0 pl-0 pl-md-3">
                         <h2 class="inner-heading">Ethical Business Practice</h2>
                         <p>We value our clients and partners and strive to avoid any potential conflicts of interest that may arise in a competitive market. We will not accept any sort of fraud or corruption under any circumstances.</p>
                     </div>
                 </div>
                 <div class="icon-w-text d-flex flex-wrap flex-md-nowrap align-items-center mt-5" data-aos="fade-left" data-aos-offset="250" data-aos-delay="250">
-                    <!--<img alt="<?php echo WEBSITE_NAME; ?>" src="assets/images/about/ab-icon-5.png">-->
+                    <!--<span class="lm-icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#365bed" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4.5" y="10.5" width="15" height="10" rx="2"/><path d="M8 10.5V7a4 4 0 0 1 8 0v3.5"/><circle cx="12" cy="15.5" r="1.5"/></svg></span>-->
                     <div class="pt-3 pt-md-0 pl-0 pl-md-3">
                         <h2 class="inner-heading">Clientele Data Security</h2>
                         <p>The management of <?php echo WEBSITE_NAME; ?> believes in protecting our clients' data and follow intellectual property standards. we always respect the client's expertise and non-disclosure agreement conditions.</p>

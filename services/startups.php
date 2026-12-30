@@ -1,21 +1,24 @@
-<?php include '../include/header.php'; ?>
-<div class="inner-header start-up-banner d-flex align-items-center">
+<?php include '../include/header.php'; ?><link rel="stylesheet" href="/assets/css/legacy-modern.css">
+
+<div class="embed-responsive hero-banner lm-hero">
     <div class="container">
-        <div class="row align-items-center py-5">
-            <div class="col-md-6" data-aos="fade-right">
-                <h1 class="light text-capitalize">Top Professional</h1>
-                <h1 class="bold">Apps for Startups</h1>
-                <p class="hero"> At <?php echo WEBSITE_NAME; ?>, we are dedicated to offering innovative software solutions that give companies the wings to soar to new heights with their businesses.</p>
-                <a href="/contact" class="btn btn-white hvr-ripple-out form-btn-mobile">Discuss Your Plan</a>
+        <div class="row h-100 align-items-center">
+            <div class="col-lg-6 mt-auto mb-auto">
+                <div class="section-heading bann-cont">
+                    <h1>Top Professional <span class="text-accent">Apps for Startups</span></h1>
+                    <p>At <?php echo WEBSITE_NAME; ?>, we are dedicated to offering innovative software solutions that give companies the wings to soar to new heights with their businesses.</p>
+                    <div class="btn-wrapper">
+                        <a href="/contact" class="btn btn-gr">Discuss Your Plan</a>
+                    </div>
+                </div>
             </div>
-            <div class="col-md-4 offset-md-2" data-aos="fade-left">
+            <div class="col-lg-5 offset-lg-1 mt-auto mb-auto lm-form-col">
                 <?php include '../include/service-banner-form.php'; ?>
             </div>
         </div>
     </div>
 </div>
-<div class="scroll-wrap"><a class="scroll bounce" href="#" onclick="scrollDown()"></a></div>
-</header>
+
 <section id="inner-content" class="black inner-content ecom-bg-1">
     <div class="container">
         <div class="row align-items-center py-lg-5 left-full">

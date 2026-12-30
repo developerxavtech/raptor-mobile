@@ -11,6 +11,21 @@ $meta = [
         "description" => "Flutter app development services for iOS, Android and web from one codebase. Design, build, launch and support with Raptor Mobile Apps."
     ],
     
+    "/mobile-app-development-company" => [
+        "title" => "Mobile App Development Company in USA | Raptor Mobile Apps",
+        "description" => "Raptor Mobile Apps offers custom mobile app development services in the USA for iOS, Android, and cross-platform apps. Discuss your project with our experts."
+    ],
+    
+    "/android-app-development" => [
+        "title" => "Android App Development Services | Raptor Mobile Apps",
+        "description" => "Raptor Mobile Apps builds custom Android apps in Kotlin and Java, from UI/UX design to Google Play launch and support. Discuss your Android app project today."
+    ],
+    
+    "/ai-development-services" => [
+        "title" => "AI Development Services | Raptor Mobile Apps",
+        "description" => "Build custom AI agents, chatbots, LLM applications, and automation solutions with Raptor Mobile Apps. Explore our AI development services."
+    ],
+    
     "/services/application-development" => [
         "title" => "Custom Mobile App Development Services | Raptor Mobile Apps",
         "description" => "Looking for expert app developers? Our mobile app development services in the USA deliver custom high-quality Android & iOS apps on time and on budget."

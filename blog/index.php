@@ -1,20 +1,21 @@
 
 
 <?php $body_class = 'blog-list-page'; ?>
-<?php include '../include/header.php'; ?>
+<?php include '../include/header.php'; ?><link rel="stylesheet" href="/assets/css/legacy-modern.css">
 
-<div id="about-header" class="inner-header about-testimonils-banner d-flex align-items-center">
+
+<div class="embed-responsive hero-banner lm-hero lm-hero-compact">
     <div class="container">
-        <div class="row align-items-center justify-content-center text-center py-5">
-            <div class="col-md-8 center aos-init aos-animate" data-aos="fade-right">
-                <h1 class="bold">Insights & Tech Trends</h1>
-                <p class="hero">Explore our latest thoughts on mobile app development, design innovation, and digital strategy.</p>
-            
+        <div class="row h-100">
+            <div class="col-lg-9 mt-auto mb-auto">
+                <div class="section-heading bann-cont">
+                    <h1>Insights & Tech Trends</h1>
+                    <p>Explore our latest thoughts on mobile app development, design innovation, and digital strategy.</p>
+                </div>
             </div>
         </div>
     </div>
 </div>
-
 
 <section id="blog-listing" class="grey-bg">
     <div class="container">
