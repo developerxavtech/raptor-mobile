@@ -42,26 +42,7 @@ setInputFilter(document.getElementsByName("customer_phone"), function(value) {
   
   
   
-  (function () {
-      
-    // Get full current URL (includes query + hash if present)
-    var fullUrl = window.location.href;
-
-    // Remove hash (#section) because canonical should not include it
-    fullUrl = fullUrl.split('#')[0];
-
-    // Check if canonical already exists
-    var canonical = document.querySelector("link[rel='canonical']");
-
-    if (!canonical) {
-        canonical = document.createElement("link");
-        canonical.setAttribute("rel", "canonical");
-        document.head.appendChild(canonical);
-    }
-
-    console.log(canonical)
-    canonical.setAttribute("href", fullUrl);
-})();
+  // Canonical is printed server-side in include/header.php (removed the JS that copied the current URL, including ?utm params).
 
 
 $(document).ready(function () {

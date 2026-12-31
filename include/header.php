@@ -17,6 +17,12 @@ if ($currentPath === '') {
 $title = $meta[$currentPath]['title'] ?? WEBSITE_NAME;
 $description = $meta[$currentPath]['description'] ?? "Leading mobile app development company.";
 
+// Canonical: pages may set $canonical before including this file; otherwise use the clean URL (no query string).
+if (empty($canonical)) {
+    $canonicalPath = preg_replace('#/index$#', '', preg_replace('#\.php$#', '', $currentPath));
+    $canonical = 'https://raptormobileapps.com' . ($canonicalPath === '' ? '/' : $canonicalPath);
+}
+
 ?>
 
 <title><?php echo htmlspecialchars($title); ?></title>

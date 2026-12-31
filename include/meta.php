@@ -8,7 +8,7 @@ $meta = [
     
     "/flutter-app-development" => [
         "title" => "Flutter App Development Company USA | Raptor Mobile Apps",
-        "description" => "Flutter app development services for iOS, Android and web from one codebase. Design, build, launch and support with Raptor Mobile Apps."
+        "description" => "Raptor Mobile Apps plans, designs, builds and supports custom Flutter apps for iOS, Android, web and desktop. Book a free consultation: 872 201 1166."
     ],
     
     "/mobile-app-development-company" => [
